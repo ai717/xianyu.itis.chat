@@ -7,6 +7,8 @@
 body{margin:0;font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;background:var(--bg);color:var(--ink)}
 a{color:var(--ink);text-decoration:none}
 a:hover{color:var(--accent);text-decoration:underline}
+.detail section a{color:var(--accent);text-decoration:underline;text-underline-offset:3px}
+.detail section a:hover{color:#bf4306}
 .prerender{position:absolute!important;left:-9999px!important;top:auto;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
 .topbar{position:sticky;top:0;z-index:10;background:rgba(253,246,236,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--border)}
 .topbar-in{max-width:1080px;margin:0 auto;padding:10px 16px;display:flex;align-items:center;gap:10px;flex-wrap:wrap}
