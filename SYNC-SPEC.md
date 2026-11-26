@@ -20,7 +20,7 @@
 
 - 看板每周一约 10:00 增补（每期 5–15 条）后，当期新数据组包 → 本地跑门禁（见 §5）→ 直发 GitHub（单提交推送 main）→ **发后邮件通知 evergreen333@gmail.com**（主题注明期次与增量/全量数），不再等审核回执。
 - 日常同步只需更新 data.json / data-en.json 并推送：仓库内 `.github/workflows/sync-on-data-push.yml` 会在 data 文件变更时自动运行 `node sync-site-seo.js` 并回提交生成的静态层（index.html、en/index.html、sitemap.xml、data-fallback.js、data-en-fallback.js、item/、en/item/）。
-- ⚠️ 首发时（2026-11-26）发布 token 无 workflow 权限，workflow 文件未能随站推送，现存于本地站源 `.github/workflows/`；在 token 补 workflow 权限或经 GitHub 网页端手动添加该文件之前，例行同步一律走本地 `node sync-site-seo.js` 后整站 publish.py 直推（效果等同）。
+- 注：狗爸爸 2026-11-26 已给发布 token 补齐 workflow 权限，`.github/workflows/sync-on-data-push.yml` 已随提交 318f54b 上仓；例行同步仍按本地 `node sync-site-seo.js` 后整站 publish.py 直推（与 workflow 自动重生成效果等同）。
 - 首次或大改版时本地先实跑 `node sync-site-seo.js` 验证，再整站推送。
 
 ## 3. 去重
@@ -67,3 +67,4 @@
 - **SEO 基线（对齐 money 站 §8）**：每页 unique title/description（description 经 metaDesc() 截断 160 字）；canonical、robots（index,follow,max-image-preview:large,max-snippet:-1；404 页为 noindex,follow）；OG 全套（type/title/description/url/image/site_name/locale）+ Twitter 卡全套（card/title/description/image），og:image 一律用 `https://xianyu.itis.chat/og-image.png`（1200×630 PNG，不用 SVG）；中英首页 hreflang 互指 + x-default，**详情页中英成对互指 + x-default**（本站有 /en/item/ 详情，与 money 只有中文详情不同）；sitemap 全部条目（首页 + 110 条详情）都带 xhtml:link alternates；JSON-LD 首页 WebSite/CollectionPage/FAQPage、详情 Product 且可解析；标题层级语义化（首页 H1 唯一、卡片标题 H2、详情 H1 + section H2）。
 - **统计代码**：GTM 容器 **GTM-MTSFR94G**（狗爸爸 2026-11-26 提供）。生成器把狗爸爸给的代码原样注入每个页面 `<head>` 之后（中英首页经 injectHome 幂等注入、详情页在模板里、404 页静态写入），每页只能有一份；生成器内置计数门禁（任一页 GTM-MTSFR94G 出现次数 ≠ 1 即中止）。容器号变更只认狗爸爸新给的，不许编造或借用其它站的。
 - **移动端基线**：viewport 只留 `width=device-width, initial-scale=1.0`（禁止 maximum-scale/user-scalable=no）；375px 实测中英首页与中英详情页无横向滚动/溢出、顶栏不撑破；网格用 `minmax(min(320px,100%),1fr)`；搜索框 font-size 16px 防 iOS 聚焦缩放；小屏（≤560px）有专门收紧段（hero/wrap/detail/footer 内边距、stats 三列均分、brand 可换行）。
+- **首页分页与排序（2026-11-26 狗爸爸要求补，app.js 客户端实现，勿回退）**：卡片列表每页 20 条（`PER_PAGE=20`）；底部分页控件 `#pager`（上一页/下一页 + 页码，页数 >7 时省略号收拢）显示「第 X / Y 页 · 共 N 条」，排序行右侧有顶部简版 `#pager-top`（仅多页时出现，‹ X/Y ›）。排序下拉 `#sort` 与分类 chips 同排同风格，四档：`newest` 最新优先（默认，issueId 大→小、同 id 大→小）、`priceAsc` 价格低→高、`priceDesc` 价格高→低、`riskAsc` 风险低→高（low<medium<high<extreme）。价格键从 `priceHint` 文本抽全部数字（兼容 ¥/$/元/起/区间写法）：低→高取最小值、高→低取最大值，抽不到数字沉底，同组内按最新优先。筛选/搜索/排序/只看想试任一变化自动回第 1 页，单卡收藏切换保持当前页（页码越界自动收拢）；当前页与排序只存 app.js state，不用 localStorage（收藏仍用原 key）。空结果不显示分页控件。分页/排序只作用于卡片列表渲染，不动 prerender nav、JSON-LD ItemList 与 sitemap；分页按钮与排序下拉高度 ≥40px，375px 不溢出、无横滚。文案走 app.js 双语字典 T（sortLabel/sorts/prev/next/pageInfo）。
