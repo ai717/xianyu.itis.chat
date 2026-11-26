@@ -13,6 +13,13 @@ const path = require('path');
 const ROOT = __dirname;
 const BASE = 'https://xianyu.itis.chat';
 const CATS = ['ai-account','ai-install','prompt-skill','template-pack','custom-design','content-service','course-coach','coupon-rights'];
+// GTM 容器（狗爸爸 2026-11-26 提供）：紧跟 <head> 之后注入，每页仅一份，代码一字不改
+const GTM = `<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-MTSFR94G"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>`;
 const RISKS = ['low','medium','high','extreme'];
 const RISK_ZH = {low:'低风险',medium:'中风险',high:'高风险',extreme:'极高风险'};
 const RISK_EN = {low:'Low risk',medium:'Medium risk',high:'High risk',extreme:'Extreme risk'};
@@ -55,7 +62,12 @@ function detailPage(it, data, lang){
   const isEn = lang === 'en';
   const cat = data.categories.find(c => c.key === it.category);
   const url = isEn ? `${BASE}/en/item/${it.id}/` : `${BASE}/item/${it.id}/`;
-  const prefix = isEn ? '../../' : '../';
+  const altZh = `${BASE}/item/${it.id}/`;
+  const altEn = `${BASE}/en/item/${it.id}/`;
+  // rootPrefix 回到站点根目录：中文详情 /item/<id>/ 需 ../../，英文详情 /en/item/<id>/ 需 ../../../
+  const rootPrefix = isEn ? '../../../' : '../../';
+  // homePrefix 回到本语言首页：中文 ../../ → /，英文 ../../ → /en/
+  const homePrefix = '../../';
   const L = isEn ? {
     brand:'AI Micro-Product Radar', home:'Home', cat:'Category', price:'Price hint', risk:'Risk level',
     pack:'Packaging tip', riskTip:'Risk warning', summary:'What it is', source:'Source', srcNote:'Source note',
@@ -74,26 +86,36 @@ function detailPage(it, data, lang){
   return `<!DOCTYPE html>
 <html lang="${isEn ? 'en' : 'zh-CN'}">
 <head>
+${GTM}
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>${esc(it.title)} | ${L.brand}</title>
 <meta name="description" content="${esc(metaDesc(it.summary))}">
 <link rel="canonical" href="${url}">
+<link rel="alternate" hreflang="zh-CN" href="${altZh}">
+<link rel="alternate" hreflang="en" href="${altEn}">
+<link rel="alternate" hreflang="x-default" href="${altZh}">
 <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">
 <meta property="og:type" content="article">
+<meta property="og:site_name" content="${L.brand}">
+<meta property="og:locale" content="${isEn ? 'en_US' : 'zh_CN'}">
 <meta property="og:title" content="${esc(it.title)}">
 <meta property="og:description" content="${esc(metaDesc(it.summary))}">
 <meta property="og:url" content="${url}">
 <meta property="og:image" content="${BASE}/og-image.png">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" type="image/svg+xml" href="${prefix}favicon.svg">
-<link rel="stylesheet" href="${prefix}style.css">
+<meta name="twitter:title" content="${esc(it.title)}">
+<meta name="twitter:description" content="${esc(metaDesc(it.summary))}">
+<meta name="twitter:image" content="${BASE}/og-image.png">
+<link rel="icon" type="image/svg+xml" href="${rootPrefix}favicon.svg">
+<link rel="manifest" href="${rootPrefix}site.webmanifest">
+<link rel="stylesheet" href="${rootPrefix}style.css">
 <script type="application/ld+json">${JSON.stringify(ld)}</script>
 </head>
 <body>
-<header class="topbar"><div class="topbar-in"><a class="brand" href="${prefix}${isEn ? 'en/' : ''}">🐟 ${L.brand}</a><nav><a href="${prefix}${isEn ? 'en/' : ''}">${L.home}</a></nav></div></header>
+<header class="topbar"><div class="topbar-in"><a class="brand" href="${homePrefix}">🐟 ${L.brand}</a><nav><a href="${homePrefix}">${L.home}</a></nav></div></header>
 <main class="detail">
-  <p><a href="${prefix}${isEn ? 'en/' : ''}">${L.back}</a></p>
+  <p><a href="${homePrefix}">${L.back}</a></p>
   <h1>${esc(it.title)}</h1>
   <div class="meta"><span class="tag">${esc(cat ? cat.name : it.category)}</span><span class="risk risk-${it.riskLevel}">${isEn ? RISK_EN[it.riskLevel] : RISK_ZH[it.riskLevel]}</span><span class="price">${esc(it.priceHint)}</span></div>
   <section><h2>${L.summary}</h2><p>${esc(it.summary)}</p></section>
@@ -115,7 +137,15 @@ for (const it of en.items) {
   const dir = path.join(ROOT,'en','item', String(it.id)); fs.mkdirSync(dir, {recursive:true});
   fs.writeFileSync(path.join(dir,'index.html'), detailPage(it, en, 'en'));
 }
-console.log('detail pages ok');
+for (const it of zh.items) {
+  const h = fs.readFileSync(path.join(ROOT,'item',String(it.id),'index.html'),'utf8');
+  if ((h.match(/GTM-MTSFR94G/g) || []).length !== 1) fail(`zh detail ${it.id} GTM count != 1`);
+}
+for (const it of en.items) {
+  const h = fs.readFileSync(path.join(ROOT,'en','item',String(it.id),'index.html'),'utf8');
+  if ((h.match(/GTM-MTSFR94G/g) || []).length !== 1) fail(`en detail ${it.id} GTM count != 1`);
+}
+console.log('detail pages ok (GTM x1 each)');
 
 // ---------- home JSON-LD + prerender ----------
 function injectHome(file, data, lang){
@@ -138,6 +168,8 @@ function injectHome(file, data, lang){
   const pre = '<nav class="prerender" aria-hidden="true">' + data.items.map(it =>
     `<a href="${isEn ? '../' : ''}item/${it.id}/">${esc(it.title)}</a>`).join('') + '</nav>';
   let html = fs.readFileSync(file, 'utf8');
+  if (!html.includes('GTM-MTSFR94G')) html = html.replace(/<head>/, '<head>\n' + GTM);
+  if ((html.match(/GTM-MTSFR94G/g) || []).length !== 1) fail(`${file} GTM count != 1`);
   html = html.replace(/<!--JSONLD_START-->[\s\S]*?<!--JSONLD_END-->/, `<!--JSONLD_START-->${ldHtml}<!--JSONLD_END-->`);
   html = html.replace(/<!--PRERENDER_START-->[\s\S]*?<!--PRERENDER_END-->/, `<!--PRERENDER_START-->${pre}<!--PRERENDER_END-->`);
   fs.writeFileSync(file, html);
@@ -151,15 +183,15 @@ console.log('home JSON-LD ok');
 
 // ---------- sitemap ----------
 const urls = [
-  {loc: BASE + '/', lastmod: zh.updated, alt: true},
-  {loc: BASE + '/en/', lastmod: en.updated, alt: true},
-  ...zh.items.map(it => ({loc: `${BASE}/item/${it.id}/`, lastmod: it.sourceDate || zh.updated})),
-  ...en.items.map(it => ({loc: `${BASE}/en/item/${it.id}/`, lastmod: it.sourceDate || en.updated})),
+  {loc: BASE + '/', lastmod: zh.updated, altZh: BASE + '/', altEn: BASE + '/en/'},
+  {loc: BASE + '/en/', lastmod: en.updated, altZh: BASE + '/', altEn: BASE + '/en/'},
+  ...zh.items.map(it => ({loc: `${BASE}/item/${it.id}/`, lastmod: it.sourceDate || zh.updated, altZh: `${BASE}/item/${it.id}/`, altEn: `${BASE}/en/item/${it.id}/`})),
+  ...en.items.map(it => ({loc: `${BASE}/en/item/${it.id}/`, lastmod: it.sourceDate || en.updated, altZh: `${BASE}/item/${it.id}/`, altEn: `${BASE}/en/item/${it.id}/`})),
 ];
 const sm = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n'
   + urls.map(u => {
       let s = `  <url><loc>${u.loc}</loc><lastmod>${u.lastmod}</lastmod>`;
-      if (u.alt) s += `\n    <xhtml:link rel="alternate" hreflang="zh-CN" href="${BASE}/"/><xhtml:link rel="alternate" hreflang="en" href="${BASE}/en/"/><xhtml:link rel="alternate" hreflang="x-default" href="${BASE}/"/>`;
+      if (u.altZh) s += `\n    <xhtml:link rel="alternate" hreflang="zh-CN" href="${u.altZh}"/><xhtml:link rel="alternate" hreflang="en" href="${u.altEn}"/><xhtml:link rel="alternate" hreflang="x-default" href="${u.altZh}"/>`;
       return s + '</url>';
     }).join('\n')
   + '\n</urlset>\n';

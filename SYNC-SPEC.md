@@ -56,3 +56,14 @@
 ## 7. DNS（狗爸爸侧）
 
 - 正式域名：`xianyu` 子域名已由狗爸爸解析到 GitHub；仓库根目录 CNAME 文件已含 xianyu.itis.chat，Pages 启用（main 分支根目录）后即完成绑定。
+
+## 8. 站点装修基线（2026-11-26 狗爸爸反馈后定版，同步时勿回退）
+
+以下规则全部落在生成源头（`sync-site-seo.js` 模板、`style.css`、`app.js`、首页静态 head），每次数据同步重生成都会自动带上；改模板或样式时不得删改本节口径。
+
+- **预渲染链接表必须视觉隐藏**：首页 `<!--PRERENDER-->` 的 `.prerender` nav 是给爬虫的全量详情链接表，`style.css` 必须保留 visually-hidden 规则（position:absolute;left:-9999px;width/height:1px;overflow:hidden;clip-path:inset(50%)）——只藏视觉、保留 DOM 供抓取。删了这条规则，55 条链接会以裸文本糊满页面底部（2026-11-26 事故根因）。
+- **标题一律深墨色**：站点大标题、卡片标题（.card h2）、详情页 H1 与 section H2 用 --ink（#2b2118）；accent 橙 #e8590c 只做小元素点缀（tag 徽标、chip 选中态、价格 .price、风险徽标、链接 hover）。`a` 默认色为墨色，hover 才出 accent，不许再满屏橙红链接。
+- **详情页相对路径层数（按 URL 深度数）**：中文详情 `/item/<id>/` 回根目录用 `../../`（style.css/favicon/manifest）与回首页 `../../`；英文详情 `/en/item/<id>/` 回根目录用 `../../../`，回英文首页用 `../../`（→ /en/）。两个语言的详情页都曾经少一层导致样式 404，改 prefix 前先按深度验算并 curl 验收解析结果为 /style.css 且 200。
+- **SEO 基线（对齐 money 站 §8）**：每页 unique title/description（description 经 metaDesc() 截断 160 字）；canonical、robots（index,follow,max-image-preview:large,max-snippet:-1；404 页为 noindex,follow）；OG 全套（type/title/description/url/image/site_name/locale）+ Twitter 卡全套（card/title/description/image），og:image 一律用 `https://xianyu.itis.chat/og-image.png`（1200×630 PNG，不用 SVG）；中英首页 hreflang 互指 + x-default，**详情页中英成对互指 + x-default**（本站有 /en/item/ 详情，与 money 只有中文详情不同）；sitemap 全部条目（首页 + 110 条详情）都带 xhtml:link alternates；JSON-LD 首页 WebSite/CollectionPage/FAQPage、详情 Product 且可解析；标题层级语义化（首页 H1 唯一、卡片标题 H2、详情 H1 + section H2）。
+- **统计代码**：GTM 容器 **GTM-MTSFR94G**（狗爸爸 2026-11-26 提供）。生成器把狗爸爸给的代码原样注入每个页面 `<head>` 之后（中英首页经 injectHome 幂等注入、详情页在模板里、404 页静态写入），每页只能有一份；生成器内置计数门禁（任一页 GTM-MTSFR94G 出现次数 ≠ 1 即中止）。容器号变更只认狗爸爸新给的，不许编造或借用其它站的。
+- **移动端基线**：viewport 只留 `width=device-width, initial-scale=1.0`（禁止 maximum-scale/user-scalable=no）；375px 实测中英首页与中英详情页无横向滚动/溢出、顶栏不撑破；网格用 `minmax(min(320px,100%),1fr)`；搜索框 font-size 16px 防 iOS 聚焦缩放；小屏（≤560px）有专门收紧段（hero/wrap/detail/footer 内边距、stats 三列均分、brand 可换行）。

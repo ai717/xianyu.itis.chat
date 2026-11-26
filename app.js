@@ -25,7 +25,7 @@ function render(){
   if(!items.length){ g.innerHTML = '<div class="empty">'+T.empty+'</div>'; return; }
   g.innerHTML = items.map(function(it){
     var fav = favs.indexOf(it.id)>=0;
-    return '<article class="card"><h3><a href="'+PREFIX+'item/'+it.id+'/">'+esc(it.title)+'</a></h3>'
+    return '<article class="card"><h2><a href="'+PREFIX+'item/'+it.id+'/">'+esc(it.title)+'</a></h2>'
       +'<div class="meta"><span class="tag">'+esc(catName(it.category))+'</span><span class="risk risk-'+it.riskLevel+'">'+T.risk[it.riskLevel]+'</span>'
       +(it.effort?'<span class="tag">'+(T.effort[it.effort]||it.effort)+'</span>':'')+'</div>'
       +'<p class="sum">'+esc(it.summary)+'</p>'
