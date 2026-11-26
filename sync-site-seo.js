@@ -1,0 +1,168 @@
+/**
+ * sync-site-seo.js — xianyu.itis.chat
+ * data.json / data-en.json 更新后运行：
+ * 1. 门禁校验（id 连续、中英逐条对齐、分类白名单、必填齐全、信源完整）
+ * 2. 生成 data-fallback.js / data-en-fallback.js
+ * 3. 生成 item/<id>/ 与 en/item/<id>/ 详情页（含 JSON-LD）
+ * 4. 向首页注入 JSON-LD 与预渲染清单
+ * 5. 全量重建 sitemap.xml
+ * 任一门禁不过退出码 1。
+ */
+const fs = require('fs');
+const path = require('path');
+const ROOT = __dirname;
+const BASE = 'https://xianyu.itis.chat';
+const CATS = ['ai-account','ai-install','prompt-skill','template-pack','custom-design','content-service','course-coach','coupon-rights'];
+const RISKS = ['low','medium','high','extreme'];
+const RISK_ZH = {low:'低风险',medium:'中风险',high:'高风险',extreme:'极高风险'};
+const RISK_EN = {low:'Low risk',medium:'Medium risk',high:'High risk',extreme:'Extreme risk'};
+
+function fail(msg){ console.error('GATE FAIL: ' + msg); process.exit(1); }
+function esc(s){ return String(s == null ? '' : s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])); }
+function metaDesc(t, max = 160){ const s = String(t||'').replace(/\s+/g,' ').trim(); return s.length > max ? s.slice(0, max-1) + '…' : s; }
+
+const zh = JSON.parse(fs.readFileSync(path.join(ROOT,'data.json'),'utf8'));
+const en = JSON.parse(fs.readFileSync(path.join(ROOT,'data-en.json'),'utf8'));
+
+// ---------- gates ----------
+if (!Array.isArray(zh.items) || !zh.items.length) fail('zh items empty');
+if (zh.items.length !== en.items.length) fail(`count mismatch zh=${zh.items.length} en=${en.items.length}`);
+zh.items.forEach((it, i) => { if (it.id !== i + 1) fail(`zh id not continuous at ${i}: ${it.id}`); });
+en.items.forEach((it, i) => { if (it.id !== i + 1) fail(`en id not continuous at ${i}: ${it.id}`); });
+const REQUIRED = ['title','summary','priceHint','riskTip','packagingTip','sourceUrl','sourcePlatform'];
+for (const [lang, data] of [['zh', zh], ['en', en]]) {
+  for (const it of data.items) {
+    if (!CATS.includes(it.category)) fail(`${lang} item ${it.id} category not whitelisted: ${it.category}`);
+    if (!RISKS.includes(it.riskLevel)) fail(`${lang} item ${it.id} bad riskLevel: ${it.riskLevel}`);
+    for (const f of REQUIRED) if (!it[f] || !String(it[f]).trim()) fail(`${lang} item ${it.id} missing ${f}`);
+    if (!/^https?:\/\//.test(it.sourceUrl)) fail(`${lang} item ${it.id} bad sourceUrl`);
+  }
+  if (!Array.isArray(data.categories) || data.categories.length !== 8) fail(`${lang} categories != 8`);
+}
+zh.items.forEach((z, i) => {
+  const e = en.items[i];
+  for (const f of ['category','issueId','riskLevel','sourceUrl','sourcePlatform','boardId'])
+    if (z[f] !== e[f]) fail(`align mismatch id=${z.id} field=${f}: zh=${z[f]} en=${e[f]}`);
+});
+console.log(`gates ok: ${zh.items.length} items, zh/en aligned`);
+
+// ---------- fallback ----------
+fs.writeFileSync(path.join(ROOT,'data-fallback.js'), 'window.__XIANYU_DATA__=' + JSON.stringify(zh) + ';\n');
+fs.writeFileSync(path.join(ROOT,'data-en-fallback.js'), 'window.__XIANYU_DATA_EN__=' + JSON.stringify(en) + ';\n');
+
+// ---------- detail pages ----------
+function detailPage(it, data, lang){
+  const isEn = lang === 'en';
+  const cat = data.categories.find(c => c.key === it.category);
+  const url = isEn ? `${BASE}/en/item/${it.id}/` : `${BASE}/item/${it.id}/`;
+  const prefix = isEn ? '../../' : '../';
+  const L = isEn ? {
+    brand:'AI Micro-Product Radar', home:'Home', cat:'Category', price:'Price hint', risk:'Risk level',
+    pack:'Packaging tip', riskTip:'Risk warning', summary:'What it is', source:'Source', srcNote:'Source note',
+    date:'Source date', back:'← Back to all items', visit:'View original source'
+  } : {
+    brand:'AI小微产品雷达', home:'首页', cat:'分类', price:'参考价', risk:'风险等级',
+    pack:'包装技巧', riskTip:'风险提示', summary:'是什么', source:'来源', srcNote:'信源说明',
+    date:'信源日期', back:'← 返回全部条目', visit:'查看原文'
+  };
+  const ld = {
+    '@context':'https://schema.org','@type':'Product', name: it.title, description: metaDesc(it.summary, 300),
+    category: cat ? cat.name : it.category, url,
+    offers:{'@type':'Offer', url, availability:'https://schema.org/InStock'},
+    isBasedOn: it.sourceUrl
+  };
+  return `<!DOCTYPE html>
+<html lang="${isEn ? 'en' : 'zh-CN'}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>${esc(it.title)} | ${L.brand}</title>
+<meta name="description" content="${esc(metaDesc(it.summary))}">
+<link rel="canonical" href="${url}">
+<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">
+<meta property="og:type" content="article">
+<meta property="og:title" content="${esc(it.title)}">
+<meta property="og:description" content="${esc(metaDesc(it.summary))}">
+<meta property="og:url" content="${url}">
+<meta property="og:image" content="${BASE}/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/svg+xml" href="${prefix}favicon.svg">
+<link rel="stylesheet" href="${prefix}style.css">
+<script type="application/ld+json">${JSON.stringify(ld)}</script>
+</head>
+<body>
+<header class="topbar"><div class="topbar-in"><a class="brand" href="${prefix}${isEn ? 'en/' : ''}">🐟 ${L.brand}</a><nav><a href="${prefix}${isEn ? 'en/' : ''}">${L.home}</a></nav></div></header>
+<main class="detail">
+  <p><a href="${prefix}${isEn ? 'en/' : ''}">${L.back}</a></p>
+  <h1>${esc(it.title)}</h1>
+  <div class="meta"><span class="tag">${esc(cat ? cat.name : it.category)}</span><span class="risk risk-${it.riskLevel}">${isEn ? RISK_EN[it.riskLevel] : RISK_ZH[it.riskLevel]}</span><span class="price">${esc(it.priceHint)}</span></div>
+  <section><h2>${L.summary}</h2><p>${esc(it.summary)}</p></section>
+  <section><h2>${L.pack}</h2><p>${esc(it.packagingTip)}</p></section>
+  <section><h2>${L.riskTip}</h2><p>${esc(it.riskTip)}</p></section>
+  <section><h2>${L.source}</h2><p>${L.srcNote}：${esc(it.sourceNote || '-')}</p><p>${L.date}：${esc(it.sourceDate || '-')} · ${esc(it.sourcePlatform)} · <a href="${esc(it.sourceUrl)}" target="_blank" rel="noopener noreferrer">${L.visit}</a></p></section>
+</main>
+</body>
+</html>
+`;
+}
+function rmDir(p){ if (fs.existsSync(p)) fs.rmSync(p, {recursive:true, force:true}); }
+rmDir(path.join(ROOT,'item')); rmDir(path.join(ROOT,'en','item'));
+for (const it of zh.items) {
+  const dir = path.join(ROOT,'item', String(it.id)); fs.mkdirSync(dir, {recursive:true});
+  fs.writeFileSync(path.join(dir,'index.html'), detailPage(it, zh, 'zh'));
+}
+for (const it of en.items) {
+  const dir = path.join(ROOT,'en','item', String(it.id)); fs.mkdirSync(dir, {recursive:true});
+  fs.writeFileSync(path.join(dir,'index.html'), detailPage(it, en, 'en'));
+}
+console.log('detail pages ok');
+
+// ---------- home JSON-LD + prerender ----------
+function injectHome(file, data, lang){
+  const isEn = lang === 'en';
+  const ld = {'@context':'https://schema.org','@graph':[
+    {'@type':'WebSite', name: data.site.name, url: BASE + (isEn ? '/en/' : '/')},
+    {'@type':'CollectionPage', name: data.site.name, url: BASE + (isEn ? '/en/' : '/'),
+     mainEntity:{'@type':'ItemList', numberOfItems: data.items.length,
+       itemListElement: data.items.map((it,i)=>({'@type':'ListItem', position:i+1, url:(isEn?BASE+'/en':BASE)+'/item/'+it.id+'/', name:it.title}))}},
+    {'@type':'FAQPage', mainEntity:[
+      {'@type':'Question', name: isEn?'What is AI Micro-Product Radar?':'什么是AI小微产品雷达？',
+       acceptedAnswer:{'@type':'Answer', text: isEn?'A curated board of virtual goods and services that can be packaged and sold on Xianyu, each with a price hint, risk level, packaging tip and risk warning.':'收集能包装上闲鱼卖的虚拟商品与服务点子，每条带参考价、风险等级、包装技巧与风险提示。'}},
+      {'@type':'Question', name: isEn?'How often is it updated?':'多久更新一次？',
+       acceptedAnswer:{'@type':'Answer', text: isEn?'Every Monday, 5–15 new items per issue.':'每周一增补，每期 5–15 条。'}}
+    ]}
+  ]};
+  // verify JSON-LD parses
+  JSON.parse(JSON.stringify(ld));
+  const ldHtml = `<script type="application/ld+json">${JSON.stringify(ld)}</script>`;
+  const pre = '<nav class="prerender" aria-hidden="true">' + data.items.map(it =>
+    `<a href="${isEn ? '../' : ''}item/${it.id}/">${esc(it.title)}</a>`).join('') + '</nav>';
+  let html = fs.readFileSync(file, 'utf8');
+  html = html.replace(/<!--JSONLD_START-->[\s\S]*?<!--JSONLD_END-->/, `<!--JSONLD_START-->${ldHtml}<!--JSONLD_END-->`);
+  html = html.replace(/<!--PRERENDER_START-->[\s\S]*?<!--PRERENDER_END-->/, `<!--PRERENDER_START-->${pre}<!--PRERENDER_END-->`);
+  fs.writeFileSync(file, html);
+  const m = html.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/);
+  if (!m) fail(`${file} JSON-LD missing`);
+  JSON.parse(m[1]);
+}
+injectHome(path.join(ROOT,'index.html'), zh, 'zh');
+injectHome(path.join(ROOT,'en','index.html'), en, 'en');
+console.log('home JSON-LD ok');
+
+// ---------- sitemap ----------
+const urls = [
+  {loc: BASE + '/', lastmod: zh.updated, alt: true},
+  {loc: BASE + '/en/', lastmod: en.updated, alt: true},
+  ...zh.items.map(it => ({loc: `${BASE}/item/${it.id}/`, lastmod: it.sourceDate || zh.updated})),
+  ...en.items.map(it => ({loc: `${BASE}/en/item/${it.id}/`, lastmod: it.sourceDate || en.updated})),
+];
+const sm = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n'
+  + urls.map(u => {
+      let s = `  <url><loc>${u.loc}</loc><lastmod>${u.lastmod}</lastmod>`;
+      if (u.alt) s += `\n    <xhtml:link rel="alternate" hreflang="zh-CN" href="${BASE}/"/><xhtml:link rel="alternate" hreflang="en" href="${BASE}/en/"/><xhtml:link rel="alternate" hreflang="x-default" href="${BASE}/"/>`;
+      return s + '</url>';
+    }).join('\n')
+  + '\n</urlset>\n';
+fs.writeFileSync(path.join(ROOT,'sitemap.xml'), sm);
+console.log(`sitemap ok: ${urls.length} urls`);
+console.log('SYNC DONE');

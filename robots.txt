@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://xianyu.itis.chat/sitemap.xml
