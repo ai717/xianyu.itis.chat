@@ -20,6 +20,25 @@ const GTM = `<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-M
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
 </script>`;
+// 页脚友情链接（狗爸爸 2026-11-26 定版名单，顺序即数组顺序，两组：前 8 + 后 3；改名单只改这里并同步首页静态页脚与 SYNC-SPEC §8）
+const FRIENDS = [
+  ['https://www.moyunews.com/','摸鱼杂货店','Moyu News'],
+  ['https://muse.itis.chat/','Muse实战案例库','Muse Case'],
+  ['https://free.itis.chat/','免费开源数字资源','itis Free'],
+  ['https://m.ucncn.cn/','搞钱实验室','Money Lab'],
+  ['https://doin.win/','小游戏大全','Mini Games'],
+  ['https://itis.chat/','AI资源导航','AI Navigation'],
+  ['https://hao.itis.chat/','薅羊毛日报','Deals Daily'],
+  ['https://grokbot.itis.chat/','GrokBot实战案例','GrokBot Case'],
+  ['https://time.ucncn.cn/','专注时钟&amp;倒计时','Focus Clock'],
+  ['https://tools.ucncn.cn/','不烧心免费工具','Free Tools'],
+  ['https://star.ucncn.cn/','太空偷窥局','Space Peep Bureau'],
+];
+function friendLinks(lang){
+  const isEn = lang === 'en';
+  const mk = arr => arr.map(([u, z, e]) => `<a href="${u}" target="_blank" rel="noopener">${isEn ? e : z}</a>`).join(' · ');
+  return `<div class="footer-links">${isEn ? 'Friendly Links:' : '友情链接：'}${mk(FRIENDS.slice(0, 8))}</div>\n  <div class="footer-links">${mk(FRIENDS.slice(8))}</div>`;
+}
 const RISKS = ['low','medium','high','extreme'];
 const RISK_ZH = {low:'低风险',medium:'中风险',high:'高风险',extreme:'极高风险'};
 const RISK_EN = {low:'Low risk',medium:'Medium risk',high:'High risk',extreme:'Extreme risk'};
@@ -123,6 +142,9 @@ ${GTM}
   <section><h2>${L.riskTip}</h2><p>${esc(it.riskTip)}</p></section>
   <section><h2>${L.source}</h2><p>${L.srcNote}：${esc(it.sourceNote || '-')}</p><p>${L.date}：${esc(it.sourceDate || '-')} · ${esc(it.sourcePlatform)} · <a href="${esc(it.sourceUrl)}" target="_blank" rel="noopener noreferrer">${L.visit}</a></p></section>
 </main>
+<footer><div class="footer-in">
+  ${friendLinks(lang)}
+</div></footer>
 </body>
 </html>
 `;
@@ -146,6 +168,19 @@ for (const it of en.items) {
   if ((h.match(/GTM-MTSFR94G/g) || []).length !== 1) fail(`en detail ${it.id} GTM count != 1`);
 }
 console.log('detail pages ok (GTM x1 each)');
+
+// ---------- friend-links gate (footer drift guard) ----------
+function checkFriends(html, where){
+  let pos = -1;
+  for (const [u] of FRIENDS) {
+    const i = html.indexOf(`href="${u}"`, pos + 1);
+    if (i < 0) fail(`${where} friend link missing or out of order: ${u}`);
+    pos = i;
+  }
+}
+for (const it of zh.items) checkFriends(fs.readFileSync(path.join(ROOT,'item',String(it.id),'index.html'),'utf8'), `zh detail ${it.id}`);
+for (const it of en.items) checkFriends(fs.readFileSync(path.join(ROOT,'en','item',String(it.id),'index.html'),'utf8'), `en detail ${it.id}`);
+console.log('detail footers ok (11 friend links in order)');
 
 // ---------- home JSON-LD + prerender ----------
 function injectHome(file, data, lang){
@@ -179,7 +214,9 @@ function injectHome(file, data, lang){
 }
 injectHome(path.join(ROOT,'index.html'), zh, 'zh');
 injectHome(path.join(ROOT,'en','index.html'), en, 'en');
-console.log('home JSON-LD ok');
+checkFriends(fs.readFileSync(path.join(ROOT,'index.html'),'utf8'), 'zh home');
+checkFriends(fs.readFileSync(path.join(ROOT,'en','index.html'),'utf8'), 'en home');
+console.log('home JSON-LD ok; home footers ok (11 friend links in order)');
 
 // ---------- sitemap ----------
 const urls = [
