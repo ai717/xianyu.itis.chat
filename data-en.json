@@ -5,48 +5,48 @@
   "url": "https://xianyu.itis.chat",
   "lang": "en"
  },
- "updated": "2026-11-23",
- "totalItems": 55,
+ "updated": "2026-11-30",
+ "totalItems": 66,
  "categories": [
   {
    "key": "ai-account",
    "name": "AI Accounts & Top-ups",
-   "count": 8
+   "count": 9
   },
   {
    "key": "ai-install",
    "name": "Installation & Deployment",
-   "count": 6
+   "count": 7
   },
   {
    "key": "prompt-skill",
    "name": "Prompts / Skills",
-   "count": 10
+   "count": 13
   },
   {
    "key": "template-pack",
    "name": "Template Packs",
-   "count": 5
+   "count": 6
   },
   {
    "key": "custom-design",
    "name": "Custom Design",
-   "count": 8
+   "count": 10
   },
   {
    "key": "content-service",
    "name": "Content Services",
-   "count": 7
+   "count": 8
   },
   {
    "key": "course-coach",
    "name": "Courses & Coaching",
-   "count": 6
+   "count": 7
   },
   {
    "key": "coupon-rights",
    "name": "Coupons & Membership Perks",
-   "count": 5
+   "count": 6
   }
  ],
  "issues": [
@@ -68,6 +68,13 @@
    "id": 3,
    "label": "2026-11-23 周更",
    "date": "2026-11-23",
+   "itemCount": 11,
+   "summary": "本期 11 条（X来源 2 条），覆盖 8 个分类；Pi 生成 11 条 / 人工兜底 0 条"
+  },
+  {
+   "id": 4,
+   "label": "2026-11-30 周更",
+   "date": "2026-11-30",
    "itemCount": 11,
    "summary": "本期 11 条（X来源 2 条），覆盖 8 个分类；Pi 生成 11 条 / 人工兜底 0 条"
   }
@@ -450,7 +457,7 @@
    "videoFit": "",
    "sourcePlatform": "web",
    "sourceUrl": "https://www.hg87.cn/9780.html",
-   "sourceNote": "87 Side Hustle breakdown: Xianyu case study AOV ¥15.88, 1,315 want-to-buy, claims 1,000+ sold, cost ¥0.80, 1 minute per order (all self-reported, unverified). Price for peer reference.",
+   "sourceNote": "87 Side Hustle breakdown: Xianyu case study AOV ¥15.88, 1,315 want-to-buy, claims 1,000+ sold, cost ¥0.08, 1 minute per order (all self-reported, unverified). Price for peer reference.",
    "sourceDate": "2026-10-30"
   },
   {
@@ -1117,6 +1124,215 @@
    "sourceUrl": "http://ai8899.cn/tutorials/9952",
    "sourceNote": "AI8899 practical article 2026-08-14: Learn 3-5 niche scenarios (pet anthropomorphism, couple anniversary art, baby 100-day avatars, blessing wallpapers, ancient-style girls) with Midjourney/Stable Diffusion, batch-generate 100+ finished images, price at ¥9.9-99, deliver within 20 minutes of order, provide 2-3 free revisions; the article's claimed earnings (monthly ¥2000-15000 etc.) are self-reported and unverified.",
    "sourceDate": "2026-08-14"
+  },
+  {
+   "id": 56,
+   "boardId": 56,
+   "issueId": 4,
+   "category": "custom-design",
+   "title": "Custom WeChat Red Packet Covers with GPT | 5-Minute Delivery, Made from Your Photo",
+   "summary": "Based on the free GPT Image 2.6 skill VaneAi888/vane-gpt-image-skills (MIT open source), for individuals and merchants who urgently need red packet covers before Chinese New Year — 5-minute delivery for low-cost customer acquisition.",
+   "priceHint": "¥9.9-19.9 each (peer reference; the source post claims 5-minute delivery selling at ¥10 each)",
+   "riskLevel": "medium",
+   "riskTip": "WeChat review risk: AI-generated covers can pass official review, but never submit images involving other people's faces or brand LOGOs on their behalf — deliver only the final PNG/WebP files and let buyers upload them with their own official account or video channel; seasonal window: demand surges in the 2 weeks before Spring Festival and unit prices halve after the holiday, so prepare Spring Festival templates and warm up in advance.",
+   "packagingTip": "Title formula: Custom WeChat Red Packet Covers with GPT | 5-Minute Delivery, Made from Your Photo; show multi-style template comparison images (original → finished) on the cover; price per piece/set, anchor single pieces at ¥10; link Xianyu auto-delivery to the tutorial (Skill installation, prompts, review pitfalls); show approved screenshots in reviews. Made to order with high fulfillment cost — not a production candidate.",
+   "effort": "high",
+   "prototype": "single-file-tool",
+   "videoFit": "high",
+   "sourcePlatform": "X",
+   "sourceUrl": "https://nitter.cf/Leviwoyun/status/2122997952658727372",
+   "sourceNote": "X: @Leviwoyun's 2026-11-18 repost of @VaneAILab's GPT Image 2.6 red packet cover tutorial, claiming 5-minute delivery resold at ¥10, taking orders on Xiaohongshu and Xianyu; @VaneAILab says AI-made covers can pass WeChat review, and the monetization post covers Xiaohongshu traffic and Xianyu listing prices; comments remind sellers to deliver only the image and let buyers upload with their own official account or video channel. The 5 minutes and ¥10 are the poster's claims, with no verified sales.",
+   "sourceDate": "2026-11-18"
+  },
+  {
+   "id": 57,
+   "boardId": 57,
+   "issueId": 4,
+   "category": "custom-design",
+   "title": "Custom Pet New Year Portraits | 9 Studio Shots, Chinese Red / Black-Gold Studios",
+   "summary": "Based on the MIT open-source Skill (VaneAi888/vane-gpt-image-skills), generates 9 vertical 3:4 pet New Year portraits per order in three studio styles — Chinese red, black-gold, and pure white — for owners who want low-cost festive pet photos; the source post's ¥489 price and sales records could not be verified.",
+   "priceHint": "¥29.9-69/set (suggested price; the source post's ¥489 is unverified — do not copy it)",
+   "riskLevel": "medium",
+   "riskTip": "¥489 is the source post's one-sided claim with no sales evidence — never promise that price; GPT Image bills per image, so track costs per order; homogenization is fast, so differentiate through taste and per-image quality checks; use only the customer's own pet photos, and mark deliverables as AI-generated; demand drops sharply after Spring Festival.",
+   "packagingTip": "Show a 3×3 nine-grid preview for the customer to pick from first, then deliver high-resolution finals one by one after confirmation; deliver by sample, pay after preview; post comparison images/process videos on Xiaohongshu for traffic and take orders on Xianyu; focus promotion on the Spring Festival window. Made to order with high fulfillment cost — not a production candidate.",
+   "effort": "high",
+   "prototype": "single-file-tool",
+   "videoFit": "high",
+   "sourcePlatform": "X",
+   "sourceUrl": "https://ai211.vip/posts/352",
+   "sourceNote": "X @VaneAILab 2026-11-20 post, verified by AI211's 2026-11-21 article: the repo VaneAi888/vane-gpt-image-skills is MIT open source, with 1,221 Stars / 154 Forks per the GitHub API, and the pet New Year portrait Skill was added on 2026-11-19; by default 9 standalone vertical 3:4 portraits, previewed as a 3×3 nine-grid first; the source post claims a set sells for ¥489 on Xiaohongshu at a cost of almost 0, while AI211's verification says the ¥489 price, real orders, and costs could not be verified, with no sales records.",
+   "sourceDate": "2026-11-21"
+  },
+  {
+   "id": 58,
+   "boardId": 58,
+   "issueId": 4,
+   "category": "prompt-skill",
+   "title": "Xianyu Digital Image Pack Listing Skill | 10 Images per Pack, Auto Title & Description",
+   "summary": "A Claude Code Skill that teaches people to sell digital image packs on Xianyu, aimed at beginners building a side income from virtual goods, with a complete listing toolkit — 8-step workflow, title formulas, banned-word checks, and auto-generation scripts — solving 'how to package, price, and avoid pitfalls'.",
+   "priceHint": "¥3.88-9.9/pack (peer reference; the source site's Christmas pack actually sold for ¥3.88)",
+   "riskLevel": "medium",
+   "riskTip": "The Skill is only verified up to copy and workflow — no first sale verified (author's shop has 0 inquiries and 0 orders); Xianyu rules ban 'unverifiable virtual service goods', so copy can only lower risk, not guarantee a listing stays up; refunds for virtual goods usually favor the buyer, and 'no returns after sale' is not a platform guarantee; the Skill files themselves are under a personal-use-only license and must not be resold or redistributed.",
+   "packagingTip": "Sell 10 JPGs per pack by theme; self-check with the title formula + banned-word list (words like 资料, 教程, 微信, QQ get blocked); pay via Alipay first, then deliver files in Xianyu chat; price against a live market price list at real market rates (Christmas pack actually sold for ¥3.88, netting ¥3.86).",
+   "effort": "low",
+   "prototype": "agent-skill",
+   "videoFit": "medium",
+   "sourcePlatform": "web",
+   "sourceUrl": "https://skillhq.dev/skills/SunPrintsStudioArt/xianyu-virtual-goods",
+   "sourceNote": "SkillHQ listed v1.0.0 on 2026-11-16: a Claude Code Skill by author 萧炼舜, priced at 15 euros on SkillHQ, with 0 reviews and 0 sales; teaches selling 10-JPG digital image packs, with an 8-step workflow, title formulas, a banned-word list, and a Python title-generation script; the Christmas pack actually sold for ¥3.88, netting ¥3.86; the author says only the copy and workflow are verified, not the first sale, and the reference shop has 0 inquiries and 0 orders.",
+   "sourceDate": "2026-11-16"
+  },
+  {
+   "id": 59,
+   "boardId": 59,
+   "issueId": 4,
+   "category": "ai-account",
+   "title": "Gemini 4 Neon Top-up | Google AI Pro 1 Month, Charged to Your Own Account",
+   "summary": "Google released Gemini 4 Neon on November 18, only for Google AI Pro and Ultra users (the free plan and Plus only get Hydrogen, and the strongest Carbon is Ultra-only); to use Neon you need at least Pro, and top-ups are charged to the buyer's own account, arriving in 2 minutes on average.",
+   "priceHint": "¥159/month (peer reference; the source site's Pro top-up price; Ultra 5x ¥650/month)",
+   "riskLevel": "high",
+   "riskTip": "① Top-ups require your account, password, and 2FA secret, with risks of privacy leaks and account theft; ② Sellers mostly use stolen-card/grey-market channels, which may later trigger Google risk controls leading to refunds, membership loss, or bans; ③ Bans and deactivation are explicitly out of warranty and non-refundable; ④ Logins from multiple IPs easily trigger abnormal-login risk controls; ⑤ Xianyu may delist top-up listings at any time. Advice: use official channels first; after a top-up, change your password immediately, disable 2FA and re-bind it; never use important data or your main account for top-ups.",
+   "packagingTip": "State the tier and model clearly in the title (Neon/Carbon); include a four-tier comparison table (Free/Hydrogen/Neon/Carbon) in the description; only top up the buyer's own account, never sell ready-made accounts; after activation, teach buyers to check membership status at one.google.com and confirm Neon/Carbon appears in the Gemini App model dropdown.",
+   "effort": "low",
+   "prototype": "single-file-tool",
+   "videoFit": "low",
+   "sourcePlatform": "web",
+   "sourceUrl": "https://kw.yaoyao.chat/guide/gemini-4-neon.html",
+   "sourceNote": "瑶瑶 ai 训练师's 2026-11-21 article, checked against Google's official blog: Gemini 4 Neon was released on 2026-11-18, only for Google AI Pro and Ultra users, with Carbon Ultra-only; the mall's top-up prices are Pro ¥159/month, Ultra 5x ¥650/month, Ultra 20x ¥1350/month, charged to the buyer's own account, requiring the buyer to enter their Google account, password, and 2FA secret on the order page, arriving in 2 minutes on average; the mall claims 1726 cumulative orders, unverified; bans and deactivation are out of warranty.",
+   "sourceDate": "2026-11-21"
+  },
+  {
+   "id": 60,
+   "boardId": 60,
+   "issueId": 4,
+   "category": "template-pack",
+   "title": "Daily Printable Packs for Elementary Math & Tracing | Grades 1–6, Weekly PDF Delivery",
+   "summary": "Printable packs organized by grade and subject from the free tool site Xuexiu (xue.show), sold to parents and teachers of elementary students to save the daily time spent making and laying out practice sheets.",
+   "priceHint": "¥9.9-19.9/semester pack (suggested price; the source gives no price)",
+   "riskLevel": "low",
+   "riskTip": "The source tool itself is free — what is sold is the organizing, layout, and weekly delivery service; the listing must state the tool source is free and must not claim exclusive originality; answers must be manually checked once before shipping.",
+   "packagingTip": "Split into volumes by grade (mental math + tracing + dictation + composition paper), auto-deliver one pack per week, include an answer key and printing guide, and list for the winter break / back-to-school season.",
+   "effort": "low",
+   "prototype": "single-file-tool",
+   "videoFit": "medium",
+   "sourcePlatform": "web",
+   "sourceUrl": "https://juejin.cn/post/7712312106732847123",
+   "sourceNote": "Juejin's 2026-11-26 article introduces the free tool site Xuexiu (xue.show): completely free, no registration or login, generated locally in the browser; includes mental-math generators for grades 1–6, Chinese character tracing sheets, pinyin dictation, 300/400/500-word composition paper, English letter tracing, and a 30-day good-habit tracker, printable on A4 or exportable as PDF; the article gives no price — the price is a suggested one.",
+   "sourceDate": "2026-11-26"
+  },
+  {
+   "id": 61,
+   "boardId": 61,
+   "issueId": 4,
+   "category": "content-service",
+   "title": "AI Coding Small Jobs | Websites / Sign-up Pages / Mini Tools, 3-Day Delivery",
+   "summary": "36Kr data shows Xianyu AI coding orders surged 1732% year on year in the first half of 2026, as small merchants, creators, and solo founders with limited budgets, standardized needs, and a rush to launch buy low-cost AI development services in large numbers.",
+   "priceHint": "¥69-299/order (suggested price; the source gives no unit price; the same article says small needs cost tens to a few hundred yuan)",
+   "riskLevel": "medium",
+   "riskTip": "AI-generated code quality varies — do not take scenarios involving payments or user data; after-sales covers only 7 days of basic fixes, with version updates and long-term maintenance priced separately; remote deployment does not include admin access, only build artifacts and deployment guidance; never promise 'guaranteed launch and maintenance' in the listing.",
+   "packagingTip": "Only take standardized small jobs (showcase websites, event sign-up pages, single-file mini tools); send a requirements checklist and quote before starting; deliver full source code, deployment instructions, and a user guide; custom per-order work has high fulfillment cost and is not in the long-term production candidate pool.",
+   "effort": "high",
+   "prototype": "single-file-tool",
+   "videoFit": "high",
+   "sourcePlatform": "web",
+   "sourceUrl": "https://www.36kr.com/p/4019281219473285",
+   "sourceNote": "36Kr's repost of a WeChat official account '人人都是产品经理' article: Xianyu saw 9.816 million AI service orders in the first half of 2026, up 157% year on year, with nearly 5 million people buying AI services; AI coding and website-building orders grew 1732% year on year, AI drama series 1425%, AI PPT and office-related orders 264%, and AI service sellers averaged ¥897 in monthly sales; the article says tools like WorkBuddy, Doubao Work, and Qoder can take on simple website and app development, with small needs costing tens to a few hundred yuan; the page shows no publish date.",
+   "sourceDate": null
+  },
+  {
+   "id": 62,
+   "boardId": 62,
+   "issueId": 4,
+   "category": "ai-install",
+   "title": "Xianyu Auto-Reply + Auto-Delivery System Setup | Multi-Account, One-Click Docker Install",
+   "summary": "Based on the open-source project zhinianboke/xianyu-auto-reply (AGPL 3.0), a Python + FastAPI automated customer-service system deployed for multi-store, multi-account virtual-goods sellers, solving the high labor cost of manual replies and shipping.",
+   "priceHint": "¥99-199/setup (suggested price; the source gives no price)",
+   "riskLevel": "high",
+   "riskTip": "Never hold cookies or account login credentials on the buyer's behalf; Xianyu may ban automated operations and multi-account behavior; the AGPL license requires open-sourcing network use as well; the system needs the buyer's own server or cloud host to run; after-sales only guarantees a successful deployment, not ban risk.",
+   "packagingTip": "Remotely deploy the Docker version, configure keyword replies and auto-delivery rules per the buyer's shops, include an operations manual and common-error troubleshooting table, and charge only for deployment and configuration services.",
+   "effort": "medium",
+   "prototype": "gui-batch",
+   "videoFit": "medium",
+   "sourcePlatform": "GitHub",
+   "sourceUrl": "https://www.gstars.dev/repo/zhinianboke/xianyu-auto-reply",
+   "sourceNote": "GStars repo page (GitHub project zhinianboke/xianyu-auto-reply, AGPL 3.0, 28 contributors): a Python + FastAPI Xianyu auto-reply management system with WebSocket real-time message intake and smart auto-replies, integrating auto-delivery, auto-reviews, and auto-bumping, supporting multi-account management and one-click Docker deployment; page published 2026-11-20, updated 2026-11-21; the project has no GitHub Release, so pin a commit version.",
+   "sourceDate": "2026-11-20"
+  },
+  {
+   "id": 63,
+   "boardId": 63,
+   "issueId": 4,
+   "category": "prompt-skill",
+   "title": "Nano Banana 2.1 Top-Voted Prompt Collection | JSON-Structured Prompts with Example Images",
+   "summary": "A curated set of the top-voted public prompts in each category on AgentCraft's Nano Banana 2.1 page, covering six categories — portraits, illustration, posters, product shots, photo-to-style transfer, and photorealistic photos — broken down with JSON-structured fields, ready to copy and swap subjects, for AI art hobbyists and e-commerce image makers to use right away.",
+   "priceHint": "¥9.9-29.9 (suggested price; the source gives no price)",
+   "riskLevel": "low",
+   "riskTip": "Prompts are compiled from public Reddit/X posts (u/RIGHT200, @ChillaiKalan__, @ViralOps_) — the listing must credit the source authors and must not claim exclusive originality; results vary with model version, random seed, and resolution, so show multiple tested comparison images and never promise results identical to the examples; if generated images contain real people's likenesses, buyers are responsible for obtaining portrait authorization.",
+   "packagingTip": "Split into six volumes by category — portraits / illustration / posters / product shots / photo-to-style transfer / photorealistic photos; attach the original example image and line-by-line Chinese annotations to each prompt; provide a 'swap the subject' fill-in template (e.g., five separate fields for portraits: face / hairstyle / outfit / lighting / lens); deliver a readable PDF plus a plain-text copyable version, with the Xianyu auto-delivery link going straight to the cloud drive.",
+   "effort": "low",
+   "prototype": "prompt-workflow",
+   "videoFit": "high",
+   "sourcePlatform": "web",
+   "sourceUrl": "https://agentcraft.dev/zh/prompts/image/nano-banana-2-1/",
+   "sourceNote": "AgentCraft's 'Nano Banana 2.1 Prompts, with Example Images' page: the top-voted entry in each category is reposted in full; portraits 1,204 likes (Reddit u/RIGHT200, JSON-structured style), illustration 494 likes (X @ChillaiKalan__), photo-to-style transfer 414 likes (X @ChillaiKalan__), photorealistic photos 326 likes (X @ViralOps_); the page appears updated around 2026-11-24; no price given — the price is a suggested one.",
+   "sourceDate": null
+  },
+  {
+   "id": 64,
+   "boardId": 64,
+   "issueId": 4,
+   "category": "prompt-skill",
+   "title": "Resume Assistant Skill Pack | Polish + Job-Matched Customization + Scored Export, One Resume per Job",
+   "summary": "A packaged LinkAI open-source Skill (resume-assistant v1.0.0, MIT license) offering a 40-item checklist polish, JD gap-analysis customization, 100-point scoring, and ATS compatibility optimization, with Word / Markdown / HTML / LaTeX / PDF export, helping job seekers and resume-for-hire sellers quickly produce one tailored resume per job.",
+   "priceHint": "¥19.9-39.9 (suggested price; the source gives no price)",
+   "riskLevel": "low",
+   "riskTip": "Never fabricate experience or numbers — buyers must verify uncertain years and achievements themselves; resumes contain personal privacy, so desensitize before sharing; scores are for reference only and do not guarantee passing ATS or landing interviews; redistribution must keep the original author's attribution under the MIT license.",
+   "packagingTip": "Include the Skill install package, illustrated installation guide, hands-on examples (a customized demo matched to a JD), a Chinese version of the 40-item checklist, four template-specific export presets, and pre-made resume templates by job type, delivered instantly via cloud drive auto-delivery.",
+   "effort": "low",
+   "prototype": "agent-skill",
+   "videoFit": "medium",
+   "sourcePlatform": "web",
+   "sourceUrl": "https://link-ai.tech/skill-center/resume-assistant",
+   "sourceNote": "LinkAI Skill Center, updated 2026-11-26: the resume-assistant skill v1.0.0, MIT open source, repo github.com/Wscats/resume-assistant; 40+ item checklist polish, JD-matched customization, 100-point scoring, ATS compatibility optimization, exportable to Word / Markdown / HTML / LaTeX / PDF, four templates; the skill requires never fabricating experience or numbers and desensitizing resumes before sharing.",
+   "sourceDate": "2026-11-26"
+  },
+  {
+   "id": 65,
+   "boardId": 65,
+   "issueId": 4,
+   "category": "course-coach",
+   "title": "AI Commercial Short-Film Workflow Tutorial | Veo 3.1 + Runway Gen-4 + Keling AI, Storyboard to Final Cut",
+   "summary": "Based on Beiguo Technology's 2026-11-22 public tutorial, a full three-engine collaboration workflow with Veo 3.1 / Runway Gen-4 / Keling AI, solving the pain points of e-commerce and brand short-video creators — high waste rates, distorted product logos, and face swaps.",
+   "priceHint": "¥19.9-49.9 (suggested price; the source gives no price)",
+   "riskLevel": "medium",
+   "riskTip": "Sora web/App was discontinued on 2026-04-26, and the Videos API and sora-2 model were removed on 2026-09-24 — most online Sora top-up offers are phishing; generated videos must be explicitly labeled AI-synthesized, and music and likenesses need commercial licenses; finished-film quality varies with tool version updates and is not promised to match the sample.",
+   "packagingTip": "Include a shot-list template + visual bible template (protagonist three-view / product studio shots) + a three-engine division-of-labor cheat card, with a 45-second sample shot list (9–14 shots / 3–5 seconds of a single action per shot); design covers around the 'lock the image first, then generate' rule; deliver via cloud drive. Tutorial after-sales Q&A is heavy with high fulfillment cost — not a production candidate.",
+   "effort": "medium",
+   "prototype": "prompt-workflow",
+   "videoFit": "high",
+   "sourcePlatform": "web",
+   "sourceUrl": "https://bigolab.com/guides/6453-sora-veo-runway-kling-commercial-short-film-closed-loop-workflow",
+   "sourceNote": "Beiguo Technology's 2026-11-22 tutorial, checked on 2026-11-21 against the OpenAI Help Center, Google AI documentation, Runway Help Center, and Keling's official site: Sora web and App were discontinued on 2026-04-26, and the sora-2 model was removed on 2026-09-24; the current mainstays are Veo 3.1, Runway Gen-4, and Keling AI, with ChatGPT for storyboards and reference images; the method is to lock reference images first, then do image-to-video, splitting 45 seconds into 9–14 shots and building a visual bible; the article warns that online Sora top-up sites are often phishing.",
+   "sourceDate": "2026-11-22"
+  },
+  {
+   "id": 66,
+   "boardId": 66,
+   "issueId": 4,
+   "category": "coupon-rights",
+   "title": "JD PLUS ¥5.88 Sign-up Pitfall Guide | Open the Card, Resell the Perks to Break Even",
+   "summary": "The ¥5.88 Xianyu service to open a JD PLUS annual card actually works by the seller taking all of the buyer's points and sign-up gifts (housekeeping, laundry, courier, ¥30 no-threshold coupons, etc.), and the buyer must also hand over phone verification codes to cooperate; the advice is to open the membership yourself and resell the perks separately, which basically breaks even or earns a little.",
+   "priceHint": "¥5.88 (peer reference; the Xianyu sign-up price in the source post)",
+   "riskLevel": "high",
+   "riskTip": "Never hand phone verification codes to a stranger; sign-up services lead to all points and sign-up gifts being taken; once PLUS renewal hits its cap, no more sign-up gifts can be claimed; reselling perks must follow JD and Xianyu platform rules to avoid violations and bans; figures like ¥95 in the article are unverified claims from netizens, for reference only.",
+   "packagingTip": "1) Pitfall checklist: verification-code risks and a points-recovery breakdown table (housekeeping / laundry / shoe cleaning / courier / ¥30 coupons); 2) Illustrated steps to open PLUS yourself (JD App → My → PLUS Membership → Activate); 3) Perk resale price list: housekeeping ≈¥55 in first-tier cities, ≈¥40 in second-tier, laundry ≈¥20, shoe cleaning ≈¥15, courier 4 deliveries ≈¥20; 4) Xianyu perk-listing copy templates (title / description / delivery method / after-sales promise).",
+   "effort": "low",
+   "prototype": "single-file-tool",
+   "videoFit": "low",
+   "sourcePlatform": "web",
+   "sourceUrl": "https://linux.do/t/topic/3250435?tl=zh_CN",
+   "sourceNote": "LINUX DO post, 2026-11-26: the poster says a JD PLUS annual card can be opened on Xianyu for ¥5.88, but after ordering, the seller asks for a phone verification code and takes back 4 free-points courier perks; multiple replies explain the low price is because the seller takes all points and sign-up gifts, saying 'open PLUS directly and sell off the points and you're basically at ¥0', with housekeeping about ¥55 in first-tier cities, ≈¥40 in second-tier, laundry ¥20, shoe cleaning ¥15, and courier 5×4=¥20; all of the above are unverified claims from netizens.",
+   "sourceDate": "2026-11-26"
   }
  ]
 }

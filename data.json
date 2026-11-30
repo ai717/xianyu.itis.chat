@@ -5,48 +5,48 @@
   "url": "https://xianyu.itis.chat",
   "lang": "zh"
  },
- "updated": "2026-11-23",
- "totalItems": 55,
+ "updated": "2026-11-30",
+ "totalItems": 66,
  "categories": [
   {
    "key": "ai-account",
    "name": "AI账号与代充",
-   "count": 8
+   "count": 9
   },
   {
    "key": "ai-install",
    "name": "代装与部署",
-   "count": 6
+   "count": 7
   },
   {
    "key": "prompt-skill",
    "name": "提示词/Skill",
-   "count": 10
+   "count": 13
   },
   {
    "key": "template-pack",
    "name": "模板资料包",
-   "count": 5
+   "count": 6
   },
   {
    "key": "custom-design",
    "name": "定制设计",
-   "count": 8
+   "count": 10
   },
   {
    "key": "content-service",
    "name": "内容代做",
-   "count": 7
+   "count": 8
   },
   {
    "key": "course-coach",
    "name": "教程陪跑",
-   "count": 6
+   "count": 7
   },
   {
    "key": "coupon-rights",
    "name": "卡券权益",
-   "count": 5
+   "count": 6
   }
  ],
  "issues": [
@@ -68,6 +68,13 @@
    "id": 3,
    "label": "2026-11-23 周更",
    "date": "2026-11-23",
+   "itemCount": 11,
+   "summary": "本期 11 条（X来源 2 条），覆盖 8 个分类；Pi 生成 11 条 / 人工兜底 0 条"
+  },
+  {
+   "id": 4,
+   "label": "2026-11-30 周更",
+   "date": "2026-11-30",
    "itemCount": 11,
    "summary": "本期 11 条（X来源 2 条），覆盖 8 个分类；Pi 生成 11 条 / 人工兜底 0 条"
   }
@@ -1117,6 +1124,215 @@
    "sourceUrl": "http://ai8899.cn/tutorials/9952",
    "sourceNote": "AI8899实战文章2026-08-14：用Midjourney/Stable Diffusion学3-5个细分场景（宠物拟人化、情侣纪念画、宝宝百日头像、祈福壁纸、古风少女），批量生成100+成品图，定价9.9-99元，下单20分钟内出图、提供2-3次免费修改；该文收益预期（月入2000-15000元等）为其自述，未核实。",
    "sourceDate": "2026-08-14"
+  },
+  {
+   "id": 56,
+   "boardId": 56,
+   "issueId": 4,
+   "category": "custom-design",
+   "title": "GPT定制微信红包封面｜5分钟出图 来图定制",
+   "summary": "基于VaneAi888/vane-gpt-image-skills（MIT开源）的GPT Image 2.6免费技能，面向过年前急需红包封面的个人/商家，5分钟出图低成本获客。",
+   "priceHint": "¥9.9-19.9/张（同行参考，源帖称5分钟出图卖10块）",
+   "riskLevel": "medium",
+   "riskTip": "微信审核风险：AI生成封面可过官方审核，但严禁代传涉及他人人脸/品牌LOGO的图——只交最终PNG/WebP成品，让买家用自家公众号/视频号上传；季节性窗口：春节前2周需求爆发，节后单价腰斩，备好春节档专属模板并预热。",
+   "packagingTip": "标题公式：GPT定制微信红包封面｜5分钟出图 来图定制；封面放多风格模板对比图（原图→成品）；按张/套定价，单张锚定10元；闲鱼自动发货挂教程链接（含Skill安装、提示词、审核避坑）；评价区晒过审截图。按单出图、履约成本高，不进生产候选。",
+   "effort": "high",
+   "prototype": "single-file-tool",
+   "videoFit": "high",
+   "sourcePlatform": "X",
+   "sourceUrl": "https://nitter.cf/Leviwoyun/status/2122997952658727372",
+   "sourceNote": "X：@Leviwoyun 2026-11-18 转发 @VaneAILab 的 GPT Image 2.6 红包封面教程帖，称5分钟出图、转手卖10块钱，可去小红书、闲鱼接单；@VaneAILab 称 AI 做的封面可通过微信审核，变现篇含小红书引流与闲鱼挂链接定价；评论提醒只交图、让对方用自己的公众号或视频号上传。5分钟、10元均为帖主说法，未核实成交。",
+   "sourceDate": "2026-11-18"
+  },
+  {
+   "id": 57,
+   "boardId": 57,
+   "issueId": 4,
+   "category": "custom-design",
+   "title": "宠物新年写真定制｜9张棚拍 中国红/黑金影棚",
+   "summary": "基于MIT开源Skill（VaneAi888/vane-gpt-image-skills）按单生成9张3:4竖版宠物新年写真，含中国红/黑金/纯白三套影棚风格，适合想低成本获取宠物节日照的主人；源帖称489元售价与成交记录均无法核实。",
+   "priceHint": "¥29.9-69/套（建议定价；源帖称489元未核实，切勿照抄）",
+   "riskLevel": "medium",
+   "riskTip": "489元为源帖单方说法且无成交佐证，切勿承诺该价格；GPT Image按张计费，需逐单记账核算成本；同质化极快，靠审美把控与逐张质检建立差异；仅使用客户自家宠物照片，交付物需标明AI生成；春节过后需求会大幅衰减。",
+   "packagingTip": "先出3×3九宫格预览供客户挑样，确认无误后再逐张出高清成片；按样出图、先看预览再付款；小红书发对比图/过程视频引流，闲鱼挂链接接单；主打春节档期集中推广。按单出图、履约成本高，不进生产候选。",
+   "effort": "high",
+   "prototype": "single-file-tool",
+   "videoFit": "high",
+   "sourcePlatform": "X",
+   "sourceUrl": "https://ai211.vip/posts/352",
+   "sourceNote": "X @VaneAILab 2026-11-20 帖子，经 AI211 2026-11-21 文章核验：仓库 VaneAi888/vane-gpt-image-skills 为 MIT 开源，GitHub API 查得 1,221 Star / 154 Fork，宠物新年写真 Skill 于 2026-11-19 写入；默认 9 张独立竖版 3:4 写真，先出 3×3 九宫格预览；源帖称小红书一套卖 489 元、成本几乎为 0，AI211 核验称 489 元售价、真实订单与成本均无法核实，无成交记录。",
+   "sourceDate": "2026-11-21"
+  },
+  {
+   "id": 58,
+   "boardId": 58,
+   "issueId": 4,
+   "category": "prompt-skill",
+   "title": "闲鱼数字图片包上架Skill｜10张一包 标题详情自动生成",
+   "summary": "这是一个教人在闲鱼卖数字图片包的Claude Code Skill，面向想靠虚拟素材起副业的新手，提供8步流程、标题公式、违禁词自查、自动生成脚本等完整上架工具链，解决“不知怎么包装、怎么定价、怎么避坑”的问题。",
+   "priceHint": "¥3.88-9.9/包（同行参考，源站圣诞包实测3.88元）",
+   "riskLevel": "medium",
+   "riskTip": "Skill仅验证到文案与流程，未验证到首单成交（作者店铺0咨询0订单）；闲鱼规则禁止“无法核实的虚拟服务商品”，文案只能降风险不能保证不下架；虚拟商品退款通常判买家赢，“售出不退不换”非平台保证；Skill文件本身仅限个人使用许可，不得转售或再分发。",
+   "packagingTip": "按主题出10张JPG成包；用标题公式+违禁词表自查（资料、教程、微信、QQ等词会被拦截）；支付宝先付后在闲鱼聊天里交付文件；参考实时市场价目表按真实市价定价（圣诞包实测3.88元到手3.86元）。",
+   "effort": "low",
+   "prototype": "agent-skill",
+   "videoFit": "medium",
+   "sourcePlatform": "web",
+   "sourceUrl": "https://skillhq.dev/skills/SunPrintsStudioArt/xianyu-virtual-goods",
+   "sourceNote": "SkillHQ 2026-11-16 上架 v1.0.0：Claude Code Skill，作者萧炼舜，SkillHQ 售价 15 欧元，0 评价 0 销量；教卖 10 张 JPG 一包的数字图片包，含 8 步流程、标题公式、违禁词表与 Python 标题生成脚本，圣诞包实测 3.88 元到手 3.86 元；作者自述只验证到文案与流程、未验证到首单，参考店铺 0 咨询 0 订单。",
+   "sourceDate": "2026-11-16"
+  },
+  {
+   "id": 59,
+   "boardId": 59,
+   "issueId": 4,
+   "category": "ai-account",
+   "title": "Gemini 4 Neon 代充｜Google AI Pro 1个月 开到自己账号",
+   "summary": "谷歌11月18日发布 Gemini 4 Neon，仅面向 Google AI Pro 与 Ultra 用户（免费版与 Plus 只有 Hydrogen，最强 Carbon 只给 Ultra）；想用 Neon 至少要开 Pro，代充开到买家自己账号、平均 2 分钟到账。",
+   "priceHint": "¥159/月（同行参考，源站 Pro 代充价；Ultra 5x ¥650/月）",
+   "riskLevel": "high",
+   "riskTip": "① 代充需提供账号、密码与 2FA 密钥，存在隐私泄露与被盗号风险；② 商家多用黑卡/灰产渠道充值，后续可能触发 Google 风控导致退款、掉会员或封号；③ 封号、停用明确不在质保、不退款；④ 多 IP 登录极易触发异地登录风控；⑤ 闲鱼随时可能下架代充链接。建议：优先走官方渠道；代充完成后立即改密码、关闭 2FA 再重新绑定；重要数据、主力账号切勿用于代充。",
+   "packagingTip": "标题写清档位与模型（Neon/Carbon）；详情放四档对照表（免费/Hydrogen/Neon/Carbon）；仅做自有号代充，不卖成品号；开通后教买家去 one.google.com 查会员状态、并在 Gemini App 模型下拉栏确认 Neon/Carbon 可见。",
+   "effort": "low",
+   "prototype": "single-file-tool",
+   "videoFit": "low",
+   "sourcePlatform": "web",
+   "sourceUrl": "https://kw.yaoyao.chat/guide/gemini-4-neon.html",
+   "sourceNote": "瑶瑶 ai 训练师 2026-11-21 文章，核对谷歌官方博客：Gemini 4 Neon 2026-11-18 发布，只给 Google AI Pro 与 Ultra 用户，Carbon 只给 Ultra；该商城代充价 Pro 159 元/月、Ultra 5x 650 元/月、Ultra 20x 1350 元/月，开到买家自己账号，须在订单页填谷歌账号、密码与 2FA 密钥，平均 2 分钟到账；该商城自称累计开通 1726 单，未核实；封号停用不在质保范围。",
+   "sourceDate": "2026-11-21"
+  },
+  {
+   "id": 60,
+   "boardId": 60,
+   "issueId": 4,
+   "category": "template-pack",
+   "title": "小学口算题+描红字帖每日打印包｜1-6年级 按周配送PDF",
+   "summary": "基于免费工具站学秀网（xue.show）资源，按年级与科目整理成打印包，卖给小学生家长与老师，省去每天出题排版的时间。",
+   "priceHint": "¥9.9-19.9/学期包（建议定价，来源未给价格）",
+   "riskLevel": "low",
+   "riskTip": "源工具本身免费，卖的是整理、排版与按周配送服务，详情页必须写明工具来源免费、不得宣称独家原创；题目答案须人工核对一遍再发货。",
+   "packagingTip": "按年级分册（口算+描红+听写+作文纸），每周一包自动发货，附答案页与打印指南，寒假/开学季上架。",
+   "effort": "low",
+   "prototype": "single-file-tool",
+   "videoFit": "medium",
+   "sourcePlatform": "web",
+   "sourceUrl": "https://juejin.cn/post/7712312106732847123",
+   "sourceNote": "掘金 2026-11-26 文章介绍免费工具站学秀网（xue.show）：完全免费、免注册登录，浏览器本地生成；含小学 1-6 年级口算题生成、汉字描红字帖、看拼音写词语、300/400/500 字作文纸、英文字母描红、30 天好习惯打卡表等，可 A4 打印或导出 PDF；文章未给价格，价格为建议定价。",
+   "sourceDate": "2026-11-26"
+  },
+  {
+   "id": 61,
+   "boardId": 61,
+   "issueId": 4,
+   "category": "content-service",
+   "title": "AI编程小单代做｜官网/报名页/小工具 3天交付",
+   "summary": "36氪数据显示闲鱼2026上半年AI编程订单同比暴涨1732%，中小商家、自媒体、个体创业者因预算有限、需求标准化、追求快速上线而大量购买低价AI开发服务。",
+   "priceHint": "¥69-299/单（建议定价，来源未给单价；同文称几十到几百元可解决小需求）",
+   "riskLevel": "medium",
+   "riskTip": "AI生成代码质量参差不齐、不接涉及支付/用户数据的场景；明确售后仅含7天基础修复，版本更新与长期维护另议；远程部署不提供管理员权限，仅给构建产物与部署指引；详情页不承诺“包上线包维护”。",
+   "packagingTip": "只接标准化小单（展示型官网、活动报名页、单文件小工具）；先出需求清单与报价再开工；交付含完整源码、部署说明与使用文档；按单定制履约成本高，不纳入长期生产候选池。",
+   "effort": "high",
+   "prototype": "single-file-tool",
+   "videoFit": "high",
+   "sourcePlatform": "web",
+   "sourceUrl": "https://www.36kr.com/p/4019281219473285",
+   "sourceNote": "36氪转载微信公众号“人人都是产品经理”文章：闲鱼 2026 上半年 AI 服务交易 981.6 万单、同比增长 157%，近 500 万人购买过 AI 服务；AI 编程与网站搭建订单同比增长 1732%，AI 漫剧增长 1425%，AI PPT 及办公相关订单增长 264%，AI 服务卖家月均成交额 897 元；文章称借助 WorkBuddy、豆包工作、Qoder 等工具可接简单网站与应用开发，几十到几百元解决小需求；发布日期页面未显示。",
+   "sourceDate": null
+  },
+  {
+   "id": 62,
+   "boardId": 62,
+   "issueId": 4,
+   "category": "ai-install",
+   "title": "闲鱼自动回复+自动发货系统代部署｜多账号 Docker一键装",
+   "summary": "基于开源项目 zhinianboke/xianyu-auto-reply（AGPL 3.0），为多店多账号虚拟商品卖家提供 Python+FastAPI 自动化客服系统代部署，解决人工回复与发货的高人力成本问题。",
+   "priceHint": "¥99-199/次（建议定价，来源未给价格）",
+   "riskLevel": "high",
+   "riskTip": "Cookie/账号登录凭证绝不代管；闲鱼官方可能封禁自动化操作与多账号行为；AGPL 协议要求网络使用亦需开源；系统需买家自备服务器或云主机运行；售后仅保部署成功，不负责封号风险。",
+   "packagingTip": "远程代部署 Docker 版本，按买家店铺配置关键词回复与自动发货规则，附操作手册与常见报错排查表，仅收取部署与配置服务费。",
+   "effort": "medium",
+   "prototype": "gui-batch",
+   "videoFit": "medium",
+   "sourcePlatform": "GitHub",
+   "sourceUrl": "https://www.gstars.dev/repo/zhinianboke/xianyu-auto-reply",
+   "sourceNote": "GStars 仓库页（GitHub 项目 zhinianboke/xianyu-auto-reply，AGPL 3.0，28 位贡献者）：Python + FastAPI 闲鱼自动回复管理系统，WebSocket 实时收消息、智能自动回复，集成自动发货、自动评价、自动擦亮，支持多账号管理与 Docker 一键部署；页面发布于 2026-11-20、更新于 2026-11-21；项目无 GitHub Release，须锁定提交版本。",
+   "sourceDate": "2026-11-20"
+  },
+  {
+   "id": 63,
+   "boardId": 63,
+   "issueId": 4,
+   "category": "prompt-skill",
+   "title": "Nano Banana 2.1 高赞提示词合集｜JSON结构化写法 附成图",
+   "summary": "精选 AgentCraft 网站 Nano Banana 2.1 页面各分类点赞最高的公开提示词，涵盖人像、插画、海报、产品图、照片转画风与写实照片六大类，采用 JSON 结构化字段拆解，复制即用、换主体即出图，适合 AI 绘图爱好者与电商作图从业者快速落地。",
+   "priceHint": "¥9.9-29.9（建议定价，来源未给价格）",
+   "riskLevel": "low",
+   "riskTip": "提示词整理自 Reddit/X 公开帖子（u/RIGHT200、@ChillaiKalan__、@ViralOps_），详情页须标注来源作者，不得宣称独家原创；成图效果受模型版本、随机种子、分辨率影响，详情页放多张实测对比图，不承诺与示例完全一致；若生成图含真实人物肖像，买家自行负责获取肖像授权。",
+   "packagingTip": "按人像/插画/海报/产品图/照片转画风/写实照片六分类拆册；每条提示词附原版成图示例与逐字段中文注释；提供“换主体”填空模板（如人像版面部/发型/服装/光线/镜头五字段分离）；交付 PDF 可读版 + 纯文本可复制版双格式，闲鱼自动发货链接直达网盘。",
+   "effort": "low",
+   "prototype": "prompt-workflow",
+   "videoFit": "high",
+   "sourcePlatform": "web",
+   "sourceUrl": "https://agentcraft.dev/zh/prompts/image/nano-banana-2-1/",
+   "sourceNote": "AgentCraft“Nano Banana 2.1 提示词，附成图”页：每分类取点赞最多的一条全文贴出；人像类 1,204 赞（Reddit u/RIGHT200，JSON 结构化写法）、插画类 494 赞（X @ChillaiKalan__）、照片转画风类 414 赞（X @ChillaiKalan__）、写实照片类 326 赞（X @ViralOps_）；页面检索显示约 2026-11-24 更新，价格未给，为建议定价。",
+   "sourceDate": null
+  },
+  {
+   "id": 64,
+   "boardId": 64,
+   "issueId": 4,
+   "category": "prompt-skill",
+   "title": "简历助手Skill包｜润色+岗位定制+评分导出 一岗一版",
+   "summary": "基于 LinkAI 开源 Skill（resume-assistant v1.0.0，MIT 协议）打包，提供 40 项检查清单润色、JD 差距分析定制、100 分制评分与 ATS 兼容优化，支持 Word/Markdown/HTML/LaTeX/PDF 多格式导出，助求职者与代做卖家快速产出一岗一版定制简历。",
+   "priceHint": "¥19.9-39.9（建议定价，来源未给价格）",
+   "riskLevel": "low",
+   "riskTip": "严禁杜撰经历与数字，不确定年限业绩需买家自行求证补充；简历含个人隐私，分享前务必脱敏处理；评分仅供参考，不承诺必过 ATS 或拿到面试；二次分发须遵守 MIT 协议保留原作者署名。",
+   "packagingTip": "包含 Skill 安装包、图文安装教程、实战使用示例（贴 JD 出定制版演示）、40 项检查清单中文版对照表、四套模板专用导出预设、按岗位预制多版本成品简历模板，网盘自动发货秒到手。",
+   "effort": "low",
+   "prototype": "agent-skill",
+   "videoFit": "medium",
+   "sourcePlatform": "web",
+   "sourceUrl": "https://link-ai.tech/skill-center/resume-assistant",
+   "sourceNote": "LinkAI 技能中心 2026-11-26 更新：简历助手技能 resume-assistant v1.0.0，MIT 开源，仓库 github.com/Wscats/resume-assistant；40 多项检查清单润色、贴 JD 岗位定制、100 分制评分、ATS 兼容优化，可导出 Word/Markdown/HTML/LaTeX/PDF，四种模板；技能要求绝不杜撰经历与数字、简历分享前先脱敏。",
+   "sourceDate": "2026-11-26"
+  },
+  {
+   "id": 65,
+   "boardId": 65,
+   "issueId": 4,
+   "category": "course-coach",
+   "title": "AI商业短片制作闭环教程｜Veo 3.1+Runway Gen-4+可灵 AI 分镜到成片",
+   "summary": "基于贝果科技2026-11-22公开教程，整理Veo 3.1/Runway Gen-4/可灵AI三引擎协作全流程，解决电商与品牌短视频创作者废片率高、商品Logo畸变、人物换脸等痛点。",
+   "priceHint": "¥19.9-49.9（建议定价，来源未给价格）",
+   "riskLevel": "medium",
+   "riskTip": "Sora网页/App已于2026-04-26停用、Videos API与sora-2模型2026-09-24移除，网上声称Sora充值多为钓鱼；生成视频须显性标注AI合成，配乐与肖像需商用授权；成片效果因工具版本迭代差异大，不承诺与样片一致。",
+   "packagingTip": "拆分镜表模板+视觉圣经模板（主角三视图/商品棚拍图）+三引擎分工速查卡，附45秒样片分镜实例（9-14镜头/每镜3-5秒单一动作），封面按“先锁图再生成”口诀设计，网盘自动发货。教程类售后答疑重、履约成本高，不进生产候选。",
+   "effort": "medium",
+   "prototype": "prompt-workflow",
+   "videoFit": "high",
+   "sourcePlatform": "web",
+   "sourceUrl": "https://bigolab.com/guides/6453-sora-veo-runway-kling-commercial-short-film-closed-loop-workflow",
+   "sourceNote": "贝果科技 2026-11-22 教程，2026-11-21 按 OpenAI 帮助中心、Google AI 文档、Runway 帮助中心与可灵官网核对：Sora 网页与 App 已于 2026-04-26 停用、sora-2 模型 2026-09-24 移除；现行主力为 Veo 3.1、Runway Gen-4 与可灵 AI，ChatGPT 做分镜与参考图；方法为先锁参考图再图生视频、45 秒拆 9-14 镜、建视觉圣经；文中警告网上 Sora 充值站谨防钓鱼。",
+   "sourceDate": "2026-11-22"
+  },
+  {
+   "id": 66,
+   "boardId": 66,
+   "issueId": 4,
+   "category": "coupon-rights",
+   "title": "京东PLUS 5.88代开避坑指南｜开卡权益拆卖回本攻略",
+   "summary": "闲鱼 5.88 元代开京东 PLUS 年卡实为商家回收买家全部积分与开卡礼（家政、洗衣、快递、30 元无门槛券等），买家还需提供手机验证码配合操作；建议自己开通会员再将权益拆卖出售，基本可回本甚至小赚。",
+   "priceHint": "¥5.88（同行参考，源帖闲鱼代开价）",
+   "riskLevel": "high",
+   "riskTip": "绝不能把手机验证码交给陌生卖家；代开会导致全部积分与开卡礼被回收；PLUS 续费达上限后无法再领开卡礼；权益拆卖须遵守京东与闲鱼平台规则，防止违规封号；文中 95 元等数字均为网友自述未经核实，仅供参考。",
+   "packagingTip": "1) 避坑清单：验证码风险、积分回收明细对照表（家政/洗衣/洗鞋/快递/30元券）；2) 自己开 PLUS 步骤图解（京东 APP → 我的 → PLUS 会员 → 开通）；3) 权益拆卖价目表：一线城市家政≈55元、二线≈40元，洗衣≈20元、洗鞋≈15元、快递 4 次≈20 元；4) 闲鱼出权益话术模板（标题/描述/发货方式/售后承诺）。",
+   "effort": "low",
+   "prototype": "single-file-tool",
+   "videoFit": "low",
+   "sourcePlatform": "web",
+   "sourceUrl": "https://linux.do/t/topic/3250435?tl=zh_CN",
+   "sourceNote": "LINUX DO 2026-11-26 帖子：楼主称闲鱼 5.88 元可充京东 PLUS 年卡，下单后卖家要求提供手机验证码、并要回收 4 个免费积分快递权益；回帖多人解释便宜的原因是卖家回收全部积分与开卡礼，称“plus 直接开通再把积分出掉基本就是 0 元”，家政一线约 55 元、二线约 40 元、洗衣 20 元、洗鞋 15 元、快递 5×4=20 元；以上均为网友自述，未核实。",
+   "sourceDate": "2026-11-26"
   }
  ]
 }
