@@ -5,8 +5,8 @@
   "url": "https://xianyu.itis.chat",
   "lang": "en"
  },
- "updated": "2026-11-30",
- "totalItems": 66,
+ "updated": "2026-12-07",
+ "totalItems": 76,
  "categories": [
   {
    "key": "ai-account",
@@ -16,37 +16,37 @@
   {
    "key": "ai-install",
    "name": "Installation & Deployment",
-   "count": 7
+   "count": 8
   },
   {
    "key": "prompt-skill",
    "name": "Prompts / Skills",
-   "count": 13
+   "count": 15
   },
   {
    "key": "template-pack",
    "name": "Template Packs",
-   "count": 6
+   "count": 7
   },
   {
    "key": "custom-design",
    "name": "Custom Design",
-   "count": 10
+   "count": 12
   },
   {
    "key": "content-service",
    "name": "Content Services",
-   "count": 8
+   "count": 10
   },
   {
    "key": "course-coach",
    "name": "Courses & Coaching",
-   "count": 7
+   "count": 8
   },
   {
    "key": "coupon-rights",
    "name": "Coupons & Membership Perks",
-   "count": 6
+   "count": 7
   }
  ],
  "issues": [
@@ -77,6 +77,13 @@
    "date": "2026-11-30",
    "itemCount": 11,
    "summary": "本期 11 条（X来源 2 条），覆盖 8 个分类；Pi 生成 11 条 / 人工兜底 0 条"
+  },
+  {
+   "id": 5,
+   "label": "2026-12-07 周更",
+   "date": "2026-12-07",
+   "itemCount": 10,
+   "summary": "本期 10 条（X来源 2 条），覆盖 7 个分类；Pi 生成 9 条 / 人工兜底 1 条"
   }
  ],
  "items": [
@@ -1333,6 +1340,196 @@
    "sourceUrl": "https://linux.do/t/topic/3250435?tl=zh_CN",
    "sourceNote": "LINUX DO post, 2026-11-26: the poster says a JD PLUS annual card can be opened on Xianyu for ¥5.88, but after ordering, the seller asks for a phone verification code and takes back 4 free-points courier perks; multiple replies explain the low price is because the seller takes all points and sign-up gifts, saying 'open PLUS directly and sell off the points and you're basically at ¥0', with housekeeping about ¥55 in first-tier cities, ≈¥40 in second-tier, laundry ¥20, shoe cleaning ¥15, and courier 5×4=¥20; all of the above are unverified claims from netizens.",
    "sourceDate": "2026-11-26"
+  },
+  {
+   "id": 67,
+   "boardId": 67,
+   "issueId": 5,
+   "category": "custom-design",
+   "title": "Higgsfield Soul ID Same-Face Portrait Customization | Multi-Style Sets",
+   "summary": "Deployed on Higgsfield open-source Skills (higgsfield-soul-id + higgsfield-generate, GitHub: higgsfield-ai/skills): first train a person ID from photos, then batch-generate multi-style portraits of the same face. Targets Xianyu individual users (couple 기념, personal image packs, social media assets), selling \"one face, multiple styles, low-threshold customization\".",
+   "priceHint": "¥59-199/set (peer reference, source post says common listing price 59~199 yuan/set)",
+   "riskLevel": "medium",
+   "riskTip": "① Portrait authorization: must have buyer sign a \"Portrait Authorization Letter\" (limited to this order's generation, no secondary training, delete source images after generation), otherwise infringement risk is extremely high. ② Same-face multi-style consistency failures: Higgsfield tends to break faces at large angles/extreme lighting/accessory occlusion, must budget for manual retouching fallback costs. ③ Per-order image fulfillment costs are high (VRAM/compute + manual review), margins are thin at ≤199 yuan, not suitable as a standardized production candidate, only as a traffic-driver / high-ARPU conversion entry point.",
+   "packagingTip": "Xianyu title formula: [AI Portrait Customization] Same Face Outputs N Styles | Couple/Personal/Commemorative Photos | Per-Set Delivery | Revisions Available. Cover: left side original photo, right side 3-4 different style results (vintage/film/cyber/Korean), center badge \"Same-Face Consistency\". Per-set pricing: Basic ¥59 (3 styles/9 images), Advanced ¥129 (6 styles/18 images), Full Bundle ¥199 (10 styles/30 images). Auto-delivery: order webhook → call local/cloud API generate → upload zip to cloud drive → auto-reply with extraction code. After-sales: promise \"free fine-tune 2 times per same ID\", beyond that quoted per order; provide source-image deletion commitment letter template.",
+   "effort": "high",
+   "prototype": "single-file-tool",
+   "videoFit": "high",
+   "sourcePlatform": "X",
+   "sourceUrl": "https://aiincomeatlas.com/p/2095663131372798389/",
+   "sourceNote": "X @shanyanggm original post snapshot (AI Money Map): lists 10 Xianyu AI services, #2 AI portrait customization common listing price 59~199 yuan/set, Skills are higgsfield-soul-id + higgsfield-generate (GitHub higgsfield-ai/skills), first train person ID from photos then build multi-style portraits around the same face; post also claims Xianyu H1 2026 AI service orders 9.816M, up 157% YoY, ¥9.9 AI manhua tutorial sold 17k copies in half year, all per poster's claims, unverified.",
+   "sourceDate": null
+  },
+  {
+   "id": 68,
+   "boardId": 68,
+   "issueId": 5,
+   "category": "prompt-skill",
+   "title": "Seedance 2.5 Prompt Library Skill Pack | 1000+ Cases 15 Shot-Type Templates",
+   "summary": "Packaged from GitHub open-source project LearnPrompt/awesome-seedance (2.8k stars, MIT license): Seedance 2.5/2.0 prompt library with 1000+ traceable original-post cases, 500+ cross-model retests, 15 shot-type category templates (3D cartoon, automotive, epic fantasy, fashion lookbook, food ASMR, horror suspense, comedy meme, pets, travel city walks, etc.), 27 directly copyable templates. Suitable for short-drama/short-video creators, AI video studios, prompt engineers to quickly productionize Seedance generation.",
+   "priceHint": "¥19.9-49.9 (suggested pricing, source didn't give price)",
+   "riskLevel": "low",
+   "riskTip": "MIT license requires retaining original author attribution and license notice on redistribution; output quality varies by model version, inference parameters, random seed, no guarantee of exact match to examples; prompt cases marked \"traceable to original post\", resale must keep source links, cannot claim exclusive originality; GitHub repo last updated 2026-12-06, subsequent maintenance frequency unverified.",
+   "packagingTip": "Split by 15 shot types into independent volumes (each: core templates + result links/screenshots + \"swap-subject fill-in\" template table + original-post traceability index); produce \"Seedance 2.5 Prompt Quick-Reference Card\" single-page PDF (template name/applicable shot type/key params/example thumbnails); include \"Cross-Model Retest Record\" (model version/params/quality score); cloud-drive auto-delivery: purchase auto-pushes volume docs, asset packs, Notion/Feishu collaboration links.",
+   "effort": "low",
+   "prototype": "prompt-workflow",
+   "videoFit": "high",
+   "sourcePlatform": "web",
+   "sourceUrl": "https://shortdramaskills.com/skills/learnprompt/awesome-seedance/",
+   "sourceNote": "Short-Drama Skill site: LearnPrompt/awesome-seedance, Seedance 2.5/2.0 prompt library, 1000+ traceable original-post cases, 490+ cross-model retests, 27 copyable templates, repo actually contains 15 Skills, GitHub 2.8k stars, last updated 2026-12-06, MIT license; star count and update date per that page.",
+   "sourceDate": "2026-12-06"
+  },
+  {
+   "id": 69,
+   "boardId": 69,
+   "issueId": 5,
+   "category": "content-service",
+   "title": "Talking-Head Video Production Service | Voice-Aligned Character-Level Timestamps Remotion Output",
+   "summary": "Based on open-source Skill video-talkcraft (2.7k stars) providing talking-head video production service: buyer supplies finished voiceover and assets, service runs character-level timestamps → SHOTBOOK storyboard → Remotion renders cinematic output. Suitable for knowledge-paying instructors, short-video operators, personal IP teams needing batch high-quality talking-head videos but lacking technical implementation capability.",
+   "priceHint": "¥69-199/piece (suggested pricing, source didn't give price)",
+   "riskLevel": "medium",
+   "riskTip": "Skill page marked No license, commercial authorization unverified; output quality heavily depends on buyer's voiceover audio quality, speech-rate stability, and asset clarity; voiceover copyright, portrait/asset authorization must be provided by buyer who bears legal liability; Remotion rendering requires Node environment and consumes compute, delivery cycle unstable.",
+   "packagingTip": "Price by duration/shot count (e.g., ≤60s/≤15 shots ¥69, 60-120s/15-30 shots ¥129, >120s/>30 shots ¥199); flow: buyer submits voiceover+assets → produce first-frame low-bitrate preview to confirm style → full render → deliver Remotion master project + MP4 + SRT subtitle file; Xianyu listing: post \"Talking-Head Video Custom/Remotion Proxy Rendering\" product, SKU by duration, pin \"first frame confirm then full render\", trade via Xianyu escrow; note: per-order production, each order needs manual first-frame confirm + render time, high fulfillment cost, not included in standardized production candidates.",
+   "effort": "high",
+   "prototype": "prompt-workflow",
+   "videoFit": "high",
+   "sourcePlatform": "web",
+   "sourceUrl": "https://sourceweft.com/skills/gh-vincentwei1021-video-talkcraft-video-talkcraft-root-291b1b6f956af9a8",
+   "sourceNote": "SourceWeft: video-talkcraft, author Vincentwei1021, 2.7k stars, updated 2026-12-05, page marked No license; Chinese talking-head script + finished voiceover → CPU character-level timestamps → SHOTBOOK storyboard → Remotion output, includes 108 motion recipe cards, digital human generation not in this Skill; stars and update date per page, commercial authorization unverified.",
+   "sourceDate": "2026-12-05"
+  },
+  {
+   "id": 70,
+   "boardId": 70,
+   "issueId": 5,
+   "category": "ai-install",
+   "title": "Claude Code+Codex CC Switch Proxy Install | Domestic Model One-Click Switch Package Tutorial",
+   "summary": "CC Switch is a cross-platform desktop configuration management tool (official site ccswitch.io / GitHub Releases download) that unifies API provider configurations for AI coding tools like Claude Code and Codex with one-click switching, and includes a built-in local proxy to connect domestic models to native tools; suitable for developers who want zero-threshold use of domestic models to replace official models and are tired of manually editing JSON/TOML, purchasing proxy installation services.",
+   "priceHint": "¥29.9-69/order (suggested pricing, source did not provide price)",
+   "riskLevel": "medium",
+   "riskTip": "Only download from official site ccswitch.io or GitHub Releases; any 'CC Switch' asking for payment/recharge/account credentials is counterfeit; API Key must never be sent in plaintext by buyer (recommend on-site password entry or one-time import via password manager); local proxy 127.0.0.1:15721 must keep running, closing it means requests won't reach; Codex must restart terminal after switching providers for changes to take effect.",
+   "packagingTip": "1. Remote proxy install process: Sunlogin/ToDesk connection → download latest installer only from official site or GitHub Releases → silent install and pin to tray → import provider configs per preset list (OpenRouter, SiliconFlow, Moonshot, Z.ai, etc.) → live demo one-click switch and run Hello World. 2. Preset provider config list: includes baseURL, model names, auth method templates for 8-10 mainstream domestic/overseas proxies, delivered in both CSV/JSON formats. 3. Switch demo recording: 30-second GIF + 2-minute MP4 covering tray switching, terminal verification, error rollback three scenarios. 4. Includes troubleshooting table: proxy port occupation, certificate trust, Codex requires terminal restart, Claude Code cache residue, firewall blocking and 12 other high-frequency issues with one-click fix commands.",
+   "effort": "medium",
+   "prototype": "gui-batch",
+   "videoFit": "medium",
+   "sourcePlatform": "web",
+   "sourceUrl": "https://www.scnet.cn/help/docs/mainsite/maas/tools/cc-switch.html",
+   "sourceNote": "Supercomputing Internet help doc: CC Switch cross-platform desktop configuration management tool, unifies management of Claude Code, Codex and other API provider configurations with one-click switching, built-in local proxy default 127.0.0.1:15721 for protocol conversion; doc reminds to only download from official site ccswitch.io or GitHub Releases, any asking for payment/recharge/account credentials are counterfeit; page did not show publish date.",
+   "sourceDate": null
+  },
+  {
+   "id": 71,
+   "boardId": 71,
+   "issueId": 5,
+   "category": "course-coach",
+   "title": "Xianyu AI Recharge Seller Sourcing Screening & Pitfall Avoidance Guide Package",
+   "summary": "LuckHub Store published public guide 'Where to Find Xianyu AI Recharge Sources? Procurement Channel Comparison & Pitfall Avoidance Guide' on 2026-11-25, targeting newbie sellers wanting to do AI recharge on Xianyu, teaches four source category comparisons, four-step self-test screening method, quality guarantee refund scripts and risk control red lines, helping sellers avoid pitfalls like dropped memberships, bans, refund disputes.",
+   "priceHint": "¥19.9-39.9 (suggested pricing, source did not provide guide price)",
+   "riskLevel": "high",
+   "riskTip": "Recharge itself is high-risk: ① Black card/stolen card channels cause account bans, buyer complaints, platform liability; ② Shared slots banned due to co-rider violations; ③ Dropped memberships, bans are normal, no 'never banned' channels exist; ④ Xianyu virtual service category under strict regulation, easily delisted, throttled, many refund disputes; ⑤ This entry only sells screening methods and avoidance guide, does not sell accounts, does not provide recharge services, does not promise 'never banned', does not endorse any specific channel or price mentioned (e.g., Google AI Pro proxy activation ¥21/6 months, ChatGPT Plus exclusive slot ¥110/month, Gold Partner proxy ¥188 are this store's own list prices, not market rates).",
+   "packagingTip": "Four source category comparison table (personal account proxy/recharge/activation, finished membership accounts, shared slots/exclusive slots, peripherals & API quotas) + four-step self-test checklist (first place small retail-price order to test → ask clearly about guarantee and refund scope → avoid quotes obviously below cost → only switch to wholesale floor price after several successful orders) + guarantee script templates (including refund timeliness, replacement conditions, after-sales response SLA) + after-sales buffer pricing method (suggest adding 20%-30% buffer on top of cost before setting retail price) + cloud drive auto-delivery (Notion/Feishu doc/cloud link auto-reply).",
+   "effort": "low",
+   "prototype": "prompt-workflow",
+   "videoFit": "low",
+   "sourcePlatform": "web",
+   "sourceUrl": "https://store.luckhub.cc/articles/xianyu-ai-daichong-huoyuan",
+   "sourceNote": "LuckHub Store 2026-11-25 article: categorizes AI recharge sources into four types, four-step screening method, reminds no 'never banned' channels exist, virtual service category on Xianyu under strict regulation; page's own store prices: Google AI Pro proxy activation 6 months ¥21, ChatGPT Plus exclusive slot ¥110/month, Gold Partner proxy seat ¥188, all are this store's own list prices, not market rates, not verified as transacted.",
+   "sourceDate": "2026-11-25"
+  },
+  {
+   "id": 72,
+   "boardId": 72,
+   "issueId": 5,
+   "category": "template-pack",
+   "title": "2026 Business Year-End Summary PPT Copy Skeleton Package | 15-Page Verbatim Templates + Offline Generator",
+   "summary": "Programmer's Home website published full free article on 2026-11-27, providing 15-page page-by-page copy skeleton, three role rewrite examples and offline Python generator; suitable for sales/operations/technical staff needing to quickly produce business-style year-end PPTs to buy organized version and save formatting time.",
+   "priceHint": "¥9.9-19.9 (suggested pricing, source article completely free, voluntary support ¥10)",
+   "riskLevel": "low",
+   "riskTip": "Source article completely free, detail page must indicate source is free, must not claim exclusive original; all numeric fields are placeholders requiring buyer to fill real performance, absolutely no fabrication of performance numbers; generator self-test 8/8 passed but not verified for compatibility across environments.",
+   "packagingTip": "Split into three PDF volumes by sales/functional operations/technical product roles; includes '141-yearend-gen.py' usage tutorial (fill role + 3-5 real achievements → auto-generates 15-page slotted copy); each page annotates data placeholder explanations (e.g., GMV/conversion rate/release version number etc.); cloud drive auto-delivery, download package includes three PDFs + generator source code + fill-in examples.",
+   "effort": "low",
+   "prototype": "single-file-tool",
+   "videoFit": "medium",
+   "sourcePlatform": "web",
+   "sourceUrl": "https://www.woshird.com/article/yearend-summary-ppt-15-slides-ready-to-paste-templates-pay10-run141-mwypzzgs",
+   "sourceNote": "Programmer's Home 2026-11-27 article: 2026 Business Year-End Summary PPT 15-page page-by-page copyable copy skeleton + 10 rewrite sets + 3 role examples + 8 pitfalls + zero-dependency offline Python generator (self-test 8/8 passed), completely free; author says voluntary ¥10 one-time support accepted, as of publish 0 confirmed received; price is suggested pricing, not verified as transacted.",
+   "sourceDate": "2026-11-27"
+  },
+  {
+   "id": 73,
+   "boardId": 73,
+   "issueId": 5,
+   "category": "custom-design",
+   "title": "Christmas Phone Wallpaper Custom Pack | 10 Styles Color-Changeable 9:16 Phone + 16:9 Desktop",
+   "summary": "MagicShot official blog released 10 free Christmas wallpapers (9 portrait, 1 landscape) with full generation prompts. Buyers are individuals/small merchants wanting low-cost high-res dual-size wallpapers with DIY color changes. Since free version is only 768×1376 pixels, blurry on large screens, and daily free quota is limited, they need to pay for HD packs or recolor services.",
+   "priceHint": "¥9.9-19.9/pack (suggested pricing, source free download)",
+   "riskLevel": "low",
+   "riskTip": "Free images only 768×1376 pixels, blurry on large-screen phones/desktops; must note in details that HD version requires upscaler or high-res model regeneration; absolutely no Snoopy, Hello Kitty or other copyright character wallpapers; demand plummets after Christmas season, must list and complete promotion before Dec 25.",
+   "packagingTip": "Split into 10 style packs (Gingerbread House Pink Night Sky, Bow Candy Pattern, Pink Christmas Tree, Minimalist Line Tree, Snowy Night Village, Snowman Reindeer Penguin, Hot Chocolate, Gold Black Elegant, Snowy Night Cabin). Each pack includes: original prompts, recolor/element-swap prompt tuning tutorial, 9:16 phone version (1152×2048) and 16:9 desktop version (2048×1152) dual-size HD images, Xianyu title formula 'Christmas Wallpaper + Style Keyword + Phone/Desktop Dual-Size + Color-Changeable', cover 9-grid: 1st full finished image, 2nd-3rd phone/desktop real-device previews, 4th prompt screenshot, 5th before/after recolor comparison, 6th-9th detail close-ups.",
+   "effort": "low",
+   "prototype": "single-file-tool",
+   "videoFit": "high",
+   "sourcePlatform": "web",
+   "sourceUrl": "http://magicshot.ai/blog/christmas-wallpaper",
+   "sourceNote": "MagicShot blog 2026-11-30 article: 10 free Christmas wallpapers downloadable, 9 phone portrait, 1 desktop landscape, each with generation prompt, free images 768x1376 pixels, each generates in under half minute, daily free count limited; article explicitly states no Snoopy, Hello Kitty or other copyright character wallpapers made.",
+   "sourceDate": "2026-11-30"
+  },
+  {
+   "id": 74,
+   "boardId": 74,
+   "issueId": 5,
+   "category": "content-service",
+   "title": "AI Exam Prep Question Bank Reorganization + Lecture Notes Ghostwriting | MinerU Parsing + NotebookLM Organization",
+   "summary": "Based on 'How to Make AI Exam Prep Courseware and Study Materials' (aiincomeatlas.com, published 2026-11-05/updated 2026-11-21) public method: use MinerU+DeepSeek API to parse scanned question banks for solution steps, NotebookLM to organize authorized audio into lecture notes, Gemini+NotebookLM to generate courseware then manual refinement. Buyers: material shop owners, instructors with recordings but no time for lecture notes, parent-teachers needing original primary school Chinese courseware.",
+   "priceHint": "¥49-199/unit (suggested pricing, source gave no price)",
+   "riskLevel": "medium",
+   "riskTip": "Must first obtain instructor recording and question bank authorization; AI answers must be manually verified term-by-term for terminology and numbers; absolutely no reselling others' teaching aids; Xiaohongshu bulk auto-posting once caused throttling/bans, must post manually.",
+   "packagingTip": "Make verifiable sample first before taking orders; three deliverables (Feishu online question bank, reorganized PDF, editable lecture notes) priced by tier; delivery files annotated with answer sources; Xiaohongshu manually post samples to test demand; per-order ghostwriting, high fulfillment cost, not included in production candidates.",
+   "effort": "high",
+   "prototype": "multidim-table",
+   "videoFit": "medium",
+   "sourcePlatform": "web",
+   "sourceUrl": "https://aiincomeatlas.com/r/notebooklm-courseware/",
+   "sourceNote": "AI Money-Making Map page: published 2026-11-05, updated 2026-11-21, compiled from 3 public shares over past 3 months; playbook: make question banks for material shops, lecture notes for instructors, sell courseware to parent-teachers; production method MinerU+DeepSeek API, NotebookLM, Gemini+manual refinement; page explicitly reminds must confirm authorization first, answers must be manually verified, don't resell others' teaching aids, first-order cycle and API costs only estimates or hearsay, unverified.",
+   "sourceDate": "2026-11-21"
+  },
+  {
+   "id": 75,
+   "boardId": 75,
+   "issueId": 5,
+   "category": "prompt-skill",
+   "title": "GrokBot Xianyu Material Shop 5-Bot Full-Process Setup Prompt Pack",
+   "summary": "From X user Dongqing's original post 'GrokBot Automated Operations | Xianyu Material Listing & Auto-Delivery Fully Solved', decomposes Xianyu virtual material process into 5 bot roles: product research, material production, Xianyu operations, Xianyu listing, auto-delivery. Suitable for individual creators or side-hustle attempters wanting to build automated Xianyu virtual material shop with AI + open-source tools.",
+   "priceHint": "¥29.9-69 (suggested pricing, source gave no price)",
+   "riskLevel": "medium",
+   "riskTip": "Author calls it 'unorthodox method', doesn't guarantee profit from following; GrokBot cloud computer logging into Xianyu has IP association ban risk; open-source projects (goofish-cli/xianyu-ai-reply/Ydisks-Xianyu-Helper) require own judgment on maintenance status and safety; materials must be original, strictly no plagiarism/porting infringement; cloud storage save ¥0.45/order, referral ~¥10 revenue are author's unilateral claims, both unverified.",
+   "packagingTip": "Includes: 1) 5-bot role comparison table (product research/material production/Xianyu operations/Xianyu listing/auto-delivery); 2) author's config-free setup prompts; 3) goofish-cli market research and auto-listing config steps; 4) Baidu Netdisk upload material get share link process; 5) xianyu-ai-reply and Ydisks-Xianyu-Helper approach auto-delivery config (product ID ↔ netdisk link mapping table template); 6) practical advice: run single product full chain first, then batch replicate and expand.",
+   "effort": "medium",
+   "prototype": "agent-skill",
+   "videoFit": "medium",
+   "sourcePlatform": "X",
+   "sourceUrl": "https://aiincomeatlas.com/p/2117918728956596385/",
+   "sourceNote": "X user Dongqing original post snapshot (AI Money-Making Map): splits Xianyu virtual material process to 5 bots, borrows goofish-cli for research and listing, Baidu Netdisk upload for links, references xianyu-ai-reply and Ydisks-Xianyu-Helper for auto-delivery config; author claims uploaded hundreds of virtual materials, multiple accounts tested and running but no profit guarantee, cloud storage save ¥0.45 each, referral ~¥10 both author's claims, unverified transactions; page shows no original post date.",
+   "sourceDate": null
+  },
+  {
+   "id": 76,
+   "boardId": 76,
+   "issueId": 5,
+   "category": "coupon-rights",
+   "title": "WPS + JD PLUS Joint Membership Resale Break-even Pack | ¥173 Actual Payment Breakdown",
+   "summary": "Official channel: WPS Super Membership 3 years with JD PLUS and other joint memberships for 1 year included. Stacking platform subsidies and points redemption for E-cards brings actual payment to ~¥173. Suitable for workers needing long-term document collaboration and JD shopping benefits at low cost for dual renewal.",
+   "priceHint": "¥173 actual payment reference (peer reference, source states ~¥193 actual payment, ~¥173 after E-card redemption)",
+   "riskLevel": "low",
+   "riskTip": "Joint membership category randomly assigned per account, JD PLUS not guaranteed; E-cards limited to 200 daily, must redeem at midnight, first-come-first-served; actual payment fluctuates with platform subsidies, final payment on order page prevails; only use official JD WPS flagship store channel, absolutely avoid unknown low-price membership codes/shared accounts to prevent ban risk.",
+   "packagingTip": "Official ordering path: Search \"WPS Membership\" on JD App homepage, add to cart and follow prompts to order, actual payment ~¥193 (per source); join store membership before ordering, use points to redeem ¥20 JD E-card after payment (200 daily limit, restocked at midnight daily), equivalent to ¥173, source states single membership per year equals ¥43.25. Includes ¥173 actual payment calculation table (list price ¥298 − platform subsidy ≈ actual payment ¥193 − E-card ¥20 = ¥173, subsidy amount reverse-calculated from source figures). Resale pitch: Only mention official channel and actual payment breakdown, no promise of winning JD PLUS, no promise of resale price; if PLUS won, use yourself; if other joint membership won, use per its benefits. Auto-delivery: Send official ordering path + redemption guide + quantity limit reminder, no proxy ordering, no account handling.",
+   "effort": "low",
+   "prototype": "multidim-table",
+   "videoFit": "low",
+   "sourcePlatform": "web",
+   "sourceUrl": "https://www.ithome.com/1/032/795.htm",
+   "sourceNote": "IT Home article: WPS Super Membership 3 years normally ¥298, buy Super Membership 3 years get JD PLUS and other joint memberships for 1 year, after stacking JD platform large subsidies actual payment ~¥193, join store membership before order, use points to redeem ¥20 JD E-card after payment, equivalent to only ¥173, single membership per year equals ¥43.25; E-card limited to 200 daily, restocked at midnight daily, which specific joint membership depends on account random assignment; page shows no publish date, search shows ~11 days ago updated; price subject to checkout page actual payment, transaction not verified.",
+   "sourceDate": null
   }
  ]
 }

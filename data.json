@@ -5,8 +5,8 @@
   "url": "https://xianyu.itis.chat",
   "lang": "zh"
  },
- "updated": "2026-11-30",
- "totalItems": 66,
+ "updated": "2026-12-07",
+ "totalItems": 76,
  "categories": [
   {
    "key": "ai-account",
@@ -16,37 +16,37 @@
   {
    "key": "ai-install",
    "name": "代装与部署",
-   "count": 7
+   "count": 8
   },
   {
    "key": "prompt-skill",
    "name": "提示词/Skill",
-   "count": 13
+   "count": 15
   },
   {
    "key": "template-pack",
    "name": "模板资料包",
-   "count": 6
+   "count": 7
   },
   {
    "key": "custom-design",
    "name": "定制设计",
-   "count": 10
+   "count": 12
   },
   {
    "key": "content-service",
    "name": "内容代做",
-   "count": 8
+   "count": 10
   },
   {
    "key": "course-coach",
    "name": "教程陪跑",
-   "count": 7
+   "count": 8
   },
   {
    "key": "coupon-rights",
    "name": "卡券权益",
-   "count": 6
+   "count": 7
   }
  ],
  "issues": [
@@ -77,6 +77,13 @@
    "date": "2026-11-30",
    "itemCount": 11,
    "summary": "本期 11 条（X来源 2 条），覆盖 8 个分类；Pi 生成 11 条 / 人工兜底 0 条"
+  },
+  {
+   "id": 5,
+   "label": "2026-12-07 周更",
+   "date": "2026-12-07",
+   "itemCount": 10,
+   "summary": "本期 10 条（X来源 2 条），覆盖 7 个分类；Pi 生成 9 条 / 人工兜底 1 条"
   }
  ],
  "items": [
@@ -1333,6 +1340,196 @@
    "sourceUrl": "https://linux.do/t/topic/3250435?tl=zh_CN",
    "sourceNote": "LINUX DO 2026-11-26 帖子：楼主称闲鱼 5.88 元可充京东 PLUS 年卡，下单后卖家要求提供手机验证码、并要回收 4 个免费积分快递权益；回帖多人解释便宜的原因是卖家回收全部积分与开卡礼，称“plus 直接开通再把积分出掉基本就是 0 元”，家政一线约 55 元、二线约 40 元、洗衣 20 元、洗鞋 15 元、快递 5×4=20 元；以上均为网友自述，未核实。",
    "sourceDate": "2026-11-26"
+  },
+  {
+   "id": 67,
+   "boardId": 67,
+   "issueId": 5,
+   "category": "custom-design",
+   "title": "Higgsfield Soul ID同脸写真定制｜多风格成套",
+   "summary": "基于Higgsfield开源Skill（higgsfield-soul-id + higgsfield-generate，GitHub: higgsfield-ai/skills）部署，先用照片训练人物ID再批量生成同一张脸的多风格写真。面向闲鱼个人用户（情侣纪念、个人形象包、社媒素材），主打「一张脸、多套风格、低门槛定制」。",
+   "priceHint": "¥59-199/套（同行参考，源帖称常见挂价59～199元/套）",
+   "riskLevel": "medium",
+   "riskTip": "① 肖像授权：必须让买家签《人像授权书》（含仅限本单生成、不二次训练、生成后删除原图），否则侵权风险极高。② 同一张脸多风格一致性翻车：Higgsfield在大角度/极端光影/配饰遮挡下易崩脸，需预留人工修图兜底成本。③ 按单出图履约成本高（显存/算力+人工审核），单价≤199元时边际利薄，不适合作为标准化生产候选，仅作引流/高客单价转化入口。",
+   "packagingTip": "闲鱼标题公式：【AI写真定制】同一张脸出N套风格｜情侣/个人/纪念照｜按套交付｜可改。封面：左侧放原图，右侧拼3-4张不同风格成片（复古/胶片/赛博/韩系），中间打标「同脸一致性」。按套定价：基础套59元(3风格/9张)、进阶套129元(6风格/18张)、全家桶199元(10风格/30张)。自动发货：订单接入Webhook→调用本地/云端API生成→压缩包上传网盘→自动回复取件码。售后：承诺「同一ID免费微调2次」，超出按单另报价；提供原图删除承诺书模板。",
+   "effort": "high",
+   "prototype": "single-file-tool",
+   "videoFit": "high",
+   "sourcePlatform": "X",
+   "sourceUrl": "https://aiincomeatlas.com/p/2095663131372798389/",
+   "sourceNote": "X @shanyanggm 原帖快照（AI搞钱地图）：列出10种闲鱼AI服务，第2种AI写真定制常见挂价59～199元/套，配Skill为higgsfield-soul-id + higgsfield-generate（GitHub higgsfield-ai/skills），先用照片训练人物ID再围绕同一张脸做多套风格写真；帖中另称闲鱼2026上半年AI服务订单981.6万单、同比增长157%，9.9元AI漫剧教程半年卖1.7万份，均为帖主说法、未核实成交。",
+   "sourceDate": null
+  },
+  {
+   "id": 68,
+   "boardId": 68,
+   "issueId": 5,
+   "category": "prompt-skill",
+   "title": "Seedance 2.5提示词库Skill包｜1000+案例 15个片型模板",
+   "summary": "基于GitHub开源项目LearnPrompt/awesome-seedance（2.8k星、MIT协议）打包的Seedance 2.5/2.0提示词库，含1000+可追溯原帖案例、近500次跨模型复测、15个片型分类模板（3D卡通、汽车、史诗奇幻、时尚lookbook、美食ASMR、恐怖悬疑、搞笑梗、宠物、旅行城市漫步等）、27个可直接复制模板。适合短剧/短视频创作者、AI视频工作室、提示词工程师快速落地Seedance生成。",
+   "priceHint": "¥19.9-49.9（建议定价，来源未给价格）",
+   "riskLevel": "low",
+   "riskTip": "MIT协议要求二次分发须保留原作者署名与许可证声明；成片效果受模型版本、推理参数、随机种子影响，不承诺与示例完全一致；提示词案例标注“可追溯原帖”，转售时须保留来源链接，不可声称独家原创；GitHub仓库近期更新为2026-12-06，后续维护频率未核实。",
+   "packagingTip": "按15个片型拆分为独立册（每册：核心模板+成片示例链接/截图+“换主体填空”模板表+原帖追溯索引）；制作《Seedance 2.5提示词速查卡》单页PDF（模板名/适用片型/关键参数/示例缩略图）；配套《跨模型复测记录表》（模型版本/参数/效果评分）；网盘自动发货：购买后自动推送含分册文档、示例素材包、Notion/飞书协作链接。",
+   "effort": "low",
+   "prototype": "prompt-workflow",
+   "videoFit": "high",
+   "sourcePlatform": "web",
+   "sourceUrl": "https://shortdramaskills.com/skills/learnprompt/awesome-seedance/",
+   "sourceNote": "短剧Skill站：LearnPrompt/awesome-seedance，Seedance 2.5/2.0提示词库，1000+条可追溯原帖案例、490+次跨模型复测、27个可复制模板，仓库内实际收录15个Skill，GitHub 2.8k星，最近更新2026-12-06，MIT协议；星数与更新日期为该页面所载。",
+   "sourceDate": "2026-12-06"
+  },
+  {
+   "id": 69,
+   "boardId": 69,
+   "issueId": 5,
+   "category": "content-service",
+   "title": "口播视频代做｜配音对齐字级时间戳 Remotion成片",
+   "summary": "基于开源Skill video-talkcraft（2.7k星）提供口播视频代制服务：买家供成品配音与素材，服务商跑字级时间戳→SHOTBOOK分镜→Remotion渲染电影感成片。适合知识付费讲师、短视频运营、个人IP团队等需批量产出高质量口播视频但缺乏技术落地能力的买家。",
+   "priceHint": "¥69-199/条（建议定价，来源未给价格）",
+   "riskLevel": "medium",
+   "riskTip": "Skill页面标注No license，商用授权未核实；成片效果强依赖买家提供的配音音质、语速稳定性及素材清晰度；配音版权、肖像/素材授权须买家自备并承担法律责任；Remotion渲染需Node环境且耗算力，交付周期不稳定。",
+   "packagingTip": "按时长/镜头数分档报价（如≤60s/≤15镜 ¥69，60-120s/15-30镜 ¥129，>120s/>30镜 ¥199）；流程：买家提交配音+素材→出首镜低码率预览确认风格→全片渲染→交付Remotion母版工程+成品MP4+SRT字幕文件；闲鱼接单：发布“口播视频定制/Remotion代渲染”商品，SKU按时长分档，置顶“先出首镜确认再全片”，交易走闲鱼担保；注：按单代做、每单需人工确认首镜+渲染耗时长，履约成本高，不纳入标准化生产候选。",
+   "effort": "high",
+   "prototype": "prompt-workflow",
+   "videoFit": "high",
+   "sourcePlatform": "web",
+   "sourceUrl": "https://sourceweft.com/skills/gh-vincentwei1021-video-talkcraft-video-talkcraft-root-291b1b6f956af9a8",
+   "sourceNote": "SourceWeft：video-talkcraft，作者Vincentwei1021，2.7k星，2026-12-05更新，页面标注No license；中文口播稿+成品配音→CPU字级时间戳→SHOTBOOK分镜→Remotion成片，含108张动效配方卡，数字人生成不在本Skill内；星数与更新日期为该页面所载，商用授权未核实。",
+   "sourceDate": "2026-12-05"
+  },
+  {
+   "id": 70,
+   "boardId": 70,
+   "issueId": 5,
+   "category": "ai-install",
+   "title": "Claude Code+Codex CC Switch代装｜国产模型一键切换包教会",
+   "summary": "CC Switch 是跨平台桌面配置管理工具（官网 ccswitch.io / GitHub Releases下载），统一管理 Claude Code、Codex 等 AI 编程工具的 API 供应商配置并一键切换，内置本地代理让国产模型接入原生工具；适合想零门槛用国产模型替代官方模型、厌倦手改 JSON/TOML 的开发者购买代装服务。",
+   "priceHint": "¥29.9-69/单（建议定价，来源未给价格）",
+   "riskLevel": "medium",
+   "riskTip": "仅从官网 ccswitch.io 或 GitHub Releases 下载，任何索要付费/充值/账号凭证的“CC Switch”均为仿冒；API Key 绝不能让买家以明文发送（建议现场输密或用密码管理器一次性导入）；本地代理 127.0.0.1:15721 必须持续运行，关闭即请求不到达；Codex 切换供应商后必须重启终端才能生效。",
+   "packagingTip": "1. 远程代装流程：向日葵/ToDesk 连接 → 仅从官网或 GitHub Releases 下载最新安装包 → 静默安装并固定到托盘 → 按预设清单导入供应商配置（OpenRouter、硅基流动、Moonshot、Z.ai 等） → 现场演示一键切换并跑通 Hello World。2. 预设供应商配置清单：含 8-10 家主流国产/海外代理的 baseURL、模型名、认证方式模板，交付 CSV/JSON 双格式。3. 切换演示录屏：30 秒 GIF + 2 分钟 MP4，覆盖托盘切换、终端验证、报错回滚三场景。4. 附报错排查表：代理端口占用、证书信任、Codex 需重启终端、Claude Code 缓存残留、防火墙拦截等 12 条高频问题及一键修复命令。",
+   "effort": "medium",
+   "prototype": "gui-batch",
+   "videoFit": "medium",
+   "sourcePlatform": "web",
+   "sourceUrl": "https://www.scnet.cn/help/docs/mainsite/maas/tools/cc-switch.html",
+   "sourceNote": "超算互联网帮助文档：CC Switch跨平台桌面端配置管理工具，统一管理Claude Code、Codex等API供应商配置并一键切换，内置本地代理默认127.0.0.1:15721做协议转换；文档提醒仅从官网ccswitch.io或GitHub Releases下载，索要付费/充值/账号凭证的均为仿冒；页面未显示发布日期。",
+   "sourceDate": null
+  },
+  {
+   "id": 71,
+   "boardId": 71,
+   "issueId": 5,
+   "category": "course-coach",
+   "title": "闲鱼AI代充卖家货源筛选与避坑指南包",
+   "summary": "LuckHub Store 2026-11-25 发布的公开指南《闲鱼AI代充货源哪里找？拿货渠道对比与避坑指南》，面向想在闲鱼做 AI 代充的新手卖家，教四类货源对比、四步自测筛选法、质保退款话术与风控红线，帮卖家少踩掉会员、封号、退款扯皮等坑。",
+   "priceHint": "¥19.9-39.9（建议定价，来源未给指南价格）",
+   "riskLevel": "high",
+   "riskTip": "代充本身高风险：① 黑卡/盗刷卡渠道导致账号被封、买家投诉、平台判责；② 共享车位被同车人违规操作连带封号；③ 掉会员、封号属常态，不存在“永不封号”渠道；④ 闲鱼虚拟服务类目强监管，极易下架、限流、退款纠纷多；⑤ 本条目仅出售筛选方法与避坑指南，不卖账号、不提供代充服务、不承诺“永不封号”、不背书文中提到的任一具体渠道或价格（如 Google AI Pro 代开通 ¥21/6个月、ChatGPT Plus 独享车位 ¥110/月、黄金合伙人代理 ¥188 为该店自家标价，非全网行情）。",
+   "packagingTip": "四类货源对比表（个人账号代充/代开通、成品会员号、共享车位/独享车位、周边配套与API额度）+ 四步自测清单（先按零售价下小单自测 → 逐条问清质保与退款口径 → 远离明显低于成本的报价 → 跑通几单后再切批发底价）+ 质保话术模板（含退款时效、换号条件、售后响应时限）+ 售后缓冲定价法（建议在进货价上叠 20%-30% 缓冲再定零售价）+ 网盘自动发货交付（Notion/飞书文档/网盘链接自动回复）。",
+   "effort": "low",
+   "prototype": "prompt-workflow",
+   "videoFit": "low",
+   "sourcePlatform": "web",
+   "sourceUrl": "https://store.luckhub.cc/articles/xianyu-ai-daichong-huoyuan",
+   "sourceNote": "LuckHub Store 2026-11-25文章：把AI代充货源分四类、四步筛选法，提醒不存在“永不封号”渠道、虚拟服务类目在闲鱼属强监管；该页本店商品标价Google AI Pro代开通6个月¥21、ChatGPT Plus独享车位¥110/月、黄金合伙人代理席位¥188，均为该店自家标价、非全网行情，未核实成交。",
+   "sourceDate": "2026-11-25"
+  },
+  {
+   "id": 72,
+   "boardId": 72,
+   "issueId": 5,
+   "category": "template-pack",
+   "title": "2026商务年终总结PPT文案骨架包｜15页逐字模板+离线生成器",
+   "summary": "人人都是程序员网站2026-11-27发布全文免费文章，提供15页逐页文案骨架、三岗位改写示例及离线Python生成器；适合需快速产出商务风年终PPT的销售/运营/技术人员购买整理版节省排版时间。",
+   "priceHint": "¥9.9-19.9（建议定价，源文全文免费、自愿支持¥10）",
+   "riskLevel": "low",
+   "riskTip": "源文全文免费、详情页必须注明来源免费、不得宣称独家原创；所有数字位均为占位符，须买家填入真实业绩，绝不代编业绩数字；生成器自检8/8通过但未核实在各环境兼容性。",
+   "packagingTip": "按销售/职能运营/技术产品三岗位拆分三册PDF；附《141-yearend-gen.py》使用教程（填岗位+3-5项真实成果→自动生成15页填好槽文案）；每页标注数据占位符说明（如GMV/转化率/上线版本号等）；网盘链接自动发货，下载包含三册PDF+生成器源码+填写示例。",
+   "effort": "low",
+   "prototype": "single-file-tool",
+   "videoFit": "medium",
+   "sourcePlatform": "web",
+   "sourceUrl": "https://www.woshird.com/article/yearend-summary-ppt-15-slides-ready-to-paste-templates-pay10-run141-mwypzzgs",
+   "sourceNote": "人人都是程序员 2026-11-27文章：2026商务年终总结PPT 15页逐页可复制文案骨架+10组改写+3类岗位示例+8个坑+零依赖离线Python生成器（自检8/8通过），全文免费；作者称可自愿¥10一次性支持、截至发布0笔已确认到账；价格为建议定价，未核实成交。",
+   "sourceDate": "2026-11-27"
+  },
+  {
+   "id": 73,
+   "boardId": 73,
+   "issueId": 5,
+   "category": "custom-design",
+   "title": "圣诞手机壁纸定制包｜10款可改色 9:16手机+16:9桌面",
+   "summary": "MagicShot 官方博客发布 10 张免费圣诞壁纸（9 竖版 1 横版）并附完整生成提示词，买家为想低成本获取高清双尺寸壁纸且可自行改色的个人/小商家，因免费版仅 768×1376 像素、大屏发虚且每日免费额度有限，需付费买高清包或改色服务。",
+   "priceHint": "¥9.9-19.9/包（建议定价，来源免费下载）",
+   "riskLevel": "low",
+   "riskTip": "免费图仅 768×1376 像素，大屏手机/桌面会发虚，须在详情页注明高清版需用放大器或高分辨率模型重出；绝不制作 Snoopy、Hello Kitty 等版权角色壁纸；圣诞季过后需求骤降，必须在 12 月 25 日前上架并完成推广。",
+   "packagingTip": "按 10 款风格拆包（姜饼屋粉色夜空、蝴蝶结糖果花纹、粉色圣诞树、极简线条树、雪夜村庄、雪人驯鹿企鹅、热巧克力、金黑优雅、雪夜小屋），每包含：原始提示词、改色/换元素提示词微调教程、9:16 手机版（1152×2048）与 16:9 桌面版（2048×1152）双尺寸高清图、闲鱼标题公式「圣诞壁纸+风格关键词+手机/桌面双尺寸+可改色」、封面九宫格：第 1 张成品全图、第 2-3 张手机/桌面实机预览、第 4 张提示词截图、第 5 张改色前后对比、第 6-9 张细节放大。",
+   "effort": "low",
+   "prototype": "single-file-tool",
+   "videoFit": "high",
+   "sourcePlatform": "web",
+   "sourceUrl": "http://magicshot.ai/blog/christmas-wallpaper",
+   "sourceNote": "MagicShot博客 2026-11-30文章：10张免费圣诞壁纸可下载，9张手机竖版、1张桌面横版，每张附生成提示词，免费图768x1376像素、每张生成不到半分钟、每天免费张数有限；文章明确未做Snoopy、Hello Kitty等版权角色壁纸。",
+   "sourceDate": "2026-11-30"
+  },
+  {
+   "id": 74,
+   "boardId": 74,
+   "issueId": 5,
+   "category": "content-service",
+   "title": "AI备考题库重排+讲义代做｜MinerU解析+NotebookLM整理",
+   "summary": "基于《AI备考课件与学习资料怎么做》（aiincomeatlas.com，2026-11-05发布/2026-11-21更新）公开方法：用MinerU+DeepSeek API解析扫描题库生成解题步骤、NotebookLM整理已授权音频为讲义、Gemini+NotebookLM生成课件再人工精修。买家为资料店主、有录音无时间做讲义的讲师、需原创小学语文课件的家长教师。",
+   "priceHint": "¥49-199/单（建议定价，来源未给价格）",
+   "riskLevel": "medium",
+   "riskTip": "须先取得讲师录音与题库授权；AI答案须人工逐题核对术语数字；绝不转卖他人教辅；小红书批量自动发帖曾导致限流封号，必须手动发布。",
+   "packagingTip": "先做可校对样品再接单；三种交付物（飞书在线题库、重排PDF、可编辑讲义）分档报价；交付文件附答案出处标注；小红书手动发样品测需求；按单代做、履约成本高，不列入生产候选。",
+   "effort": "high",
+   "prototype": "multidim-table",
+   "videoFit": "medium",
+   "sourcePlatform": "web",
+   "sourceUrl": "https://aiincomeatlas.com/r/notebooklm-courseware/",
+   "sourceNote": "AI搞钱地图页面：2026-11-05发布、2026-11-21更新，综合近3个月3篇公开分享整理；玩法为给资料店做题库、给讲师做讲义、向家长教师卖课件，生产方式MinerU+DeepSeek API、NotebookLM、Gemini+人工精修；页面明确提醒须先确认授权、答案须人工核对、不要转卖他人教辅，首单周期与接口成本只有估算或转述、未核实。",
+   "sourceDate": "2026-11-21"
+  },
+  {
+   "id": 75,
+   "boardId": 75,
+   "issueId": 5,
+   "category": "prompt-skill",
+   "title": "GrokBot闲鱼资料店5Bot全流程搭建提示词包",
+   "summary": "源自X用户冬青原帖《GrokBot自动化运营丨闲鱼做资料上架自动发货全搞定》，将闲鱼虚拟资料流程拆解为选品调研、资料制作、闲鱼运营、闲鱼上架、自动发货5个Bot分工，适合想用AI+开源工具搭建闲鱼虚拟资料自动化店铺的个人创作者或副业尝试者。",
+   "priceHint": "¥29.9-69（建议定价，来源未给价格）",
+   "riskLevel": "medium",
+   "riskTip": "作者自称野路子、不保证照做能赚钱；GrokBot云电脑登录闲鱼存在IP关联封号风险；开源项目（goofish-cli/xianyu-ai-reply/Ydisks-Xianyu-Helper）需自行判断维护状态与安全性；资料必须原创，严禁抄袭搬运侵权；网盘转存0.45元/单、拉新10元左右收益为作者单方面说法，均未核实。",
+   "packagingTip": "包含：1) 5个Bot分工对照表（选品调研/资料制作/闲鱼运营/闲鱼上架/自动发货）；2) 作者整理的去配置化搭建提示词；3) goofish-cli市场调研与自动上架配置步骤；4) 百度网盘上传资料获取分享链接流程；5) xianyu-ai-reply与Ydisks-Xianyu-Helper思路的自动发货配置（商品ID↔网盘链接对应表模板）；6) 实操建议：先跑通单件商品全链路，再批量复制扩展。",
+   "effort": "medium",
+   "prototype": "agent-skill",
+   "videoFit": "medium",
+   "sourcePlatform": "X",
+   "sourceUrl": "https://aiincomeatlas.com/p/2117918728956596385/",
+   "sourceNote": "X用户冬青原帖快照（AI搞钱地图）：把闲鱼虚拟资料流程拆给5个Bot分工，借用开源项目goofish-cli做调研与上架、百度网盘上传拿链接、参考xianyu-ai-reply与Ydisks-Xianyu-Helper配置自动发货；作者称已上传几百个虚拟资料、多个账号测试跑通但不保证赚钱，网盘转存0.45元一个、拉新10元左右均为作者说法、未核实成交；页面未显示原帖发布日期。",
+   "sourceDate": null
+  },
+  {
+   "id": 76,
+   "boardId": 76,
+   "issueId": 5,
+   "category": "coupon-rights",
+   "title": "WPS+京东PLUS联合会员拆卖回本包｜173元实付拆解",
+   "summary": "官方渠道WPS超级会员3年买赠京东PLUS等联合会员1年，叠加平台补贴与积分兑E卡后实付约173元，适合需长期文档协作与京东购物权益的打工人低成本双续命。",
+   "priceHint": "¥173实付参考（同行参考，源文称实付约193元、兑E卡后折合173元）",
+   "riskLevel": "low",
+   "riskTip": "联合会员品类随账号随机弹出，非必得京东PLUS；E卡每日限量200份需0点抢兑，手慢无；实付金额随平台补贴波动，以下单页最终实付为准；仅走京东WPS官方旗舰店正规渠道，坚决不碰来路不明的低价会员码/共享号，防封号风控。",
+   "packagingTip": "官方下单路径：京东App首页搜索“WPS 会员”，加购物车后按提示下单，实付约193元（源文称）；下单前先加入店铺会员，付款后用积分兑换20元京东E卡（每天限量200份、每日0点补货），折合173元，源文称单会员单年折合43.25元。附173元实付计算表（标价298元−平台补贴≈实付193元−E卡20元=173元，补贴额为按源文数字倒推）。拆卖话术：只讲官方渠道与实付拆解，不承诺抽中京东PLUS、不承诺转手回收价；若抽中PLUS可自用，若抽中其他联合会员按其权益自用。自动发货：发官方下单路径+兑换指引+限量提醒，不代下单、不碰账号。",
+   "effort": "low",
+   "prototype": "multidim-table",
+   "videoFit": "low",
+   "sourcePlatform": "web",
+   "sourceUrl": "https://www.ithome.com/1/032/795.htm",
+   "sourceNote": "IT之家文章：WPS超级会员3年日常298元，买超会3年送京东PLUS等联合会员1年，叠加京东平台大额补贴后实付约193元，下单前加入店铺会员、付款后可用积分兑换20元京东E卡，折合仅需173元、单会员单年折合43.25元；E卡每天限量200份、每日0点补货，联合会员具体是哪一家限账号随缘弹出；页面未显示发布日期，搜索显示约11天前更新；价格以结算页实付为准，未核实成交。",
+   "sourceDate": null
   }
  ]
 }
