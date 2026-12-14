@@ -5,48 +5,48 @@
   "url": "https://xianyu.itis.chat",
   "lang": "en"
  },
- "updated": "2026-12-07",
- "totalItems": 76,
+ "updated": "2026-12-14",
+ "totalItems": 88,
  "categories": [
   {
    "key": "ai-account",
    "name": "AI Accounts & Top-ups",
-   "count": 9
+   "count": 10
   },
   {
    "key": "ai-install",
    "name": "Installation & Deployment",
-   "count": 8
+   "count": 9
   },
   {
    "key": "prompt-skill",
    "name": "Prompts / Skills",
-   "count": 15
+   "count": 18
   },
   {
    "key": "template-pack",
    "name": "Template Packs",
-   "count": 7
+   "count": 9
   },
   {
    "key": "custom-design",
    "name": "Custom Design",
-   "count": 12
+   "count": 13
   },
   {
    "key": "content-service",
    "name": "Content Services",
-   "count": 10
+   "count": 11
   },
   {
    "key": "course-coach",
    "name": "Courses & Coaching",
-   "count": 8
+   "count": 10
   },
   {
    "key": "coupon-rights",
    "name": "Coupons & Membership Perks",
-   "count": 7
+   "count": 8
   }
  ],
  "issues": [
@@ -84,6 +84,13 @@
    "date": "2026-12-07",
    "itemCount": 10,
    "summary": "本期 10 条（X来源 2 条），覆盖 7 个分类；Pi 生成 9 条 / 人工兜底 1 条"
+  },
+  {
+   "id": 6,
+   "label": "2026-12-14 周更",
+   "date": "2026-12-14",
+   "itemCount": 12,
+   "summary": "本期 12 条（X来源 2 条），覆盖 8 个分类；Pi 生成 12 条 / 人工兜底 0 条"
   }
  ],
  "items": [
@@ -1530,6 +1537,234 @@
    "sourceUrl": "https://www.ithome.com/1/032/795.htm",
    "sourceNote": "IT Home article: WPS Super Membership 3 years normally ¥298, buy Super Membership 3 years get JD PLUS and other joint memberships for 1 year, after stacking JD platform large subsidies actual payment ~¥193, join store membership before order, use points to redeem ¥20 JD E-card after payment, equivalent to only ¥173, single membership per year equals ¥43.25; E-card limited to 200 daily, restocked at midnight daily, which specific joint membership depends on account random assignment; page shows no publish date, search shows ~11 days ago updated; price subject to checkout page actual payment, transaction not verified.",
    "sourceDate": null
+  },
+  {
+   "id": 77,
+   "boardId": 77,
+   "issueId": 6,
+   "category": "ai-install",
+   "title": "AI Skill/Agent Remote Installation Package Service with Guaranteed Working Setup",
+   "summary": "Source is scarce genuine installation service supply on Xianyu (peer prices ¥9.99-¥599, only ~8-9 genuine service listings), buyers give up at any step of download, environment, or configuration, willing to pay for one-time service of 'remote install, get running, teach to send first task'.",
+   "priceHint": "¥50/order (peer reference, source suggested price)",
+   "riskLevel": "medium",
+   "riskTip": "Risk: remote operation involves buyer account authorization, prone to trust crises or disputes. Mitigation: prominently mark on detail page 'no credential retention, full session recordable, configuration only no business operation proxy', use Sunlogin/ToDesk temporary authorization code mode, screenshot each order and retain chat records for evidence.",
+   "packagingTip": "Title formula: AI Skill Installation/Agent Installation/AI Agent Remote Deployment + Guaranteed Working + Teach First Task; cover shows remote assistance screenshot + success logs; package contents: remote session install environment + auth config + get first task running + simple verbal tutorial; booking uses Sunlogin/ToDesk temporary auth code, agree time slot for remote; after-sales promise no account/password retention, no proxy top-up, no finished account sales, privacy boundaries written into detail page pinned top.",
+   "effort": "medium",
+   "prototype": "agent-skill",
+   "videoFit": "medium",
+   "sourcePlatform": "闲鱼",
+   "sourceUrl": "https://yunzhi.dev/post/p0jjk5vlx52rx",
+   "sourceNote": "Yunzhi Forum 2026-12-12 Xianyu special test (read-only research): ~8-9 listings after deduplication, 7 new in 24h, only 2 top sellers; representative prices: Skill remote install ¥9.99, AI Agent remote deploy ¥15, local AI setup ¥88, agent setup with coaching ¥599, ¥2-3.99 traffic-draw prices; suggest ¥50 flat rate remote install and get running teaching first task. Sales/revenue figures per source claims, transaction not verified.",
+   "sourceDate": "2026-12-12"
+  },
+  {
+   "id": 78,
+   "boardId": 78,
+   "issueId": 6,
+   "category": "ai-account",
+   "title": "Xianyu AI Account Proxy Top-up/Shared Account/API Relay Ban Warning",
+   "summary": "Xianyu official 2026-12-11 governance announcement, explicitly prohibits overseas LLM account trading/rental/sharing, membership proxy top-up, API relay and Token quota sales, violations result in product deletion, publishing restriction, account freeze.",
+   "priceHint": "None (banned, no pricing)",
+   "riskLevel": "extreme",
+   "riskTip": "Self-owned account proxy top-up (using own account to top up for others) and shared accounts (multiple users taking turns) both banned; finished accounts (ready-made accounts) more easily deemed account trafficking. Session Token leakage leads to official account ban, privacy leakage; stolen card proxy top-up faces refund clawback, fund freeze; multi-IP login triggers risk control mass bans; platform one-click delist freezes shop, appeal extremely difficult to pass.",
+   "packagingTip": "Self-audit delist checklist: 1) Search shop for all links containing ChatGPT/Claude/Gemini/Sora/proxy top-up/shared account/API/Token/quota/relay/mirror/aggregation/jailbreak/remove watermark/ghostwrite thesis keywords; 2) Manually delist and delete all; 3) Check homophone codeword variants (e.g., GPT→G, Claude→Kelaude); 4) Clean up comment section violation scripts for off-platform traffic diversion; 5) If completed orders not yet shipped, proactively refund and explain platform new rules.",
+   "effort": "low",
+   "prototype": "prompt-workflow",
+   "videoFit": "low",
+   "sourcePlatform": "web",
+   "sourceUrl": "https://www.ithome.com/1/040/761.htm",
+   "sourceNote": "Source: IT Home 2026-12-11 'Xianyu Issues AI-Related Product Governance Announcement'; announcement lists prohibited categories including overseas LLM account trading/rental/sharing, membership proxy purchase/top-up, proxy registration/download/deployment/Q&A/generation, API keys and relay/proxy/mirror/aggregation calls, Token/quota/points/redemption code sales, jailbreak cracking/remove AI watermarks/deepfake/ghostwrite thesis; homophone codewords treated equally; penalties: delete products, restrict publishing, freeze accounts. Sales/revenue figures: not verified.",
+   "sourceDate": "2026-12-11"
+  },
+  {
+   "id": 79,
+   "boardId": 79,
+   "issueId": 6,
+   "category": "prompt-skill",
+   "title": "Chinese Official Writing Skill Beginner Installation Pack + Scenario Example Library",
+   "summary": "Source is GitHub open-source repo chinese-official-writing-skill (MIT license, free version sufficient for daily use), covering official document types including requests, reports, notices, letters, minutes, plans, summaries, speeches, news, and GB/T 9704 national standard formatting. Buyers are civil servants / public institution / SOE employees who don't want to fiddle with configuration and need a ready-made example library and formatting tutorials.",
+   "priceHint": "¥9.9-29.9 suggested pricing",
+   "riskLevel": "low",
+   "riskTip": "Risk: Open-source free resource questioned for selling open source. Mitigation: Bold disclaimer on first line of product detail page stating source code is free and open source; this product sells the labor service of organizing/packaging, writing the example library, and producing tutorials, and includes the original GitHub repo link; strictly comply with MIT by retaining copyright notice.",
+   "packagingTip": "Xianyu title formula: Chinese Official Writing AI Skill Pack + National Standard Formatting Tutorial + Example Library Auto-delivery; cover uses Word official document formatting before/after comparison (removing AI jargon); packaged contents: 1) organized Skill installation pack (with offline scripts) 2) scenario example library for requests/reports/notices etc. 3) GB/T 9704 formatting illustrated tutorial 4) pitfall avoidance guide; auto-delivery set to cloud drive link + extraction code; after-sales promise free sync for version updates, retain MIT attribution and note free source acquisition address on description page.",
+   "effort": "low",
+   "prototype": "agent-skill",
+   "videoFit": "medium",
+   "sourcePlatform": "GitHub",
+   "sourceUrl": "https://github.com/gongyu0918-debug/chinese-official-writing-skill",
+   "sourceNote": "Material verified: GitHub repo gongyu0918-debug/chinese-official-writing-skill, 107 stars, 9 forks, MIT license, version 2.3.6; README badges show SkillHub downloads 571,047, WorkBuddy installs 8.45w (badge numbers, not independently verified); free version sufficient for daily use, author's pro version WorkBuddy promotional period ¥6 lifetime. Unverified sales.",
+   "sourceDate": null
+  },
+  {
+   "id": 80,
+   "boardId": 80,
+   "issueId": 6,
+   "category": "prompt-skill",
+   "title": "De-AI-Flavor Writing Skill Beginner Pack",
+   "summary": "Based on GitHub 1,045-star project OUBIGFA/De-AI-Prompt-Enhancer-Writer-Booster-SKILL, provides good-writing and de-AI-writing dual modes, 24 AI trace detection items, 7 iron laws, and audit scripts; self-media creators, copywriters, student writers buy the packaged version to save configuration time and get ready-to-use before/after comparison examples and style customization instructions.",
+   "priceHint": "¥9.9-29.9 suggested pricing",
+   "riskLevel": "medium",
+   "riskTip": "License not displayed, upstream op7418/Humanizer-zh authorization chain unclear, direct packaging and distribution carries infringement risk; mitigation: contact original author for written authorization, or sell only installation tutorials + configuration templates guiding buyers to fork the original repo themselves, and explicitly state in description that code is not original.",
+   "packagingTip": "Xianyu title formula: De-AI Writing Prompt Skill Pack | Claude Code/Cursor/Windsurf Compatible | Installation Tutorial + Comparison Examples + Style Customization; cover uses before/after rewrite comparison screenshots; packaging includes installation instructions, audit script usage instructions, before/after rewrite comparison examples, proprietary style extraction template; delivery set to auto-delivery with cloud drive link; after-sales promise free sync for version updates.",
+   "effort": "low",
+   "prototype": "agent-skill",
+   "videoFit": "high",
+   "sourcePlatform": "GitHub",
+   "sourceUrl": "https://github.com/OUBIGFA/De-AI-Prompt-Enhancer-Writer-Booster-SKILL",
+   "sourceNote": "Material verified GitHub page shows 1,045 stars, 100 forks, no license displayed; features include dual modes, 24 detection items, 7 iron laws, audit script, upstream Humanizer-zh all per page claims; no sales evidence, revenue figures are suggested pricing not verified. Unverified sales.",
+   "sourceDate": null
+  },
+  {
+   "id": 81,
+   "boardId": 81,
+   "issueId": 6,
+   "category": "template-pack",
+   "title": "2027 New Year's Day Theme Class Meeting PPT Pack (Courseware + Lesson Plan + Verbatim Script)",
+   "summary": "Xiaohongshu virtual courseware track already has peers running ¥12.9-29.9 unit price, elementary homeroom teachers willing to pay for complete editable pack (courseware + lesson plan + verbatim script) to save lesson prep time.",
+   "priceHint": "¥12.9-29.9 (peer reference)",
+   "riskLevel": "medium",
+   "riskTip": "Risk: Political topic violation, font copyright, homogenization competition, unverified GMV. Mitigation: avoid politically sensitive nodes, use Source Han Sans for entire set, create differentiated content (e.g., add class interaction segment design), small-batch test before scaling.",
+   "packagingTip": "Xianyu title: 2027 New Year's Day Theme Class Meeting PPT Editable + Lesson Plan + Verbatim Script + Scenario Video; cover shows courseware homepage + lesson plan directory screenshots; packaging includes PPT source file / Word lesson plan / verbatim script TXT / imported video MP4; use Source Han Sans to avoid font infringement; check AI content label when publishing; auto-delivery set to Baidu Netdisk link; after-sales promise free resend for version updates. If per-set custom video needed then fulfillment cost high, not in production candidates.",
+   "effort": "low",
+   "prototype": "xiaohongshu-tool",
+   "videoFit": "high",
+   "sourcePlatform": "小红书",
+   "sourceUrl": "https://www.lipsw.com/wcxmdq/28484.html",
+   "sourceNote": "Wangchuang Project Net 2026-12-08 relays Xiaohongshu virtual courseware practice: theme class meeting PPT unit price ¥12.9-29.9, ¥22.9 tier includes scenario intro video; sharer claims Xiaohongshu virtual project GMV 900k+, 7-person team (sharer's claim, unverified); December topics: Winter Solstice/New Year's Day/Traffic Safety/Christmas, January: New Year's Day/Final Exam Review/Winter Break Precautions; complete delivery = editable courseware + lesson plan + verbatim script, add video for higher unit price; font must be free for commercial use (Source Han Sans safest), must check AI content label when publishing; political topics beginners avoid. Product idea: self-create 2027 New Year's Day theme class meeting PPT pack sell to elementary homeroom teachers. Pricing is peer reference, unverified sales.",
+   "sourceDate": "2026-12-08"
+  },
+  {
+   "id": 82,
+   "boardId": 82,
+   "issueId": 6,
+   "category": "template-pack",
+   "title": "2027 Zero-Based Budget + Freelance Income Tracking Multi-Dimensional Table System",
+   "summary": "itch.io has a $12 three-piece template bundle (zero-based budget/invoice tax/command center); freelancers buy the Chinese multi-dimensional table system to save configuration time and get plug-and-play use.",
+   "priceHint": "¥29.9-69 suggested pricing (system-feel product)",
+   "riskLevel": "low",
+   "riskTip": "Risk: GridLeaf original has copyright; direct resale infringes. Mitigation: Fully self-made formula logic and layout; only reference category structure; label as unofficial Chinese self-made version to avoid confusion.",
+   "packagingTip": "Xianyu title formula: 2027 Zero-Based Budget Table + Freelance Income Tracking + Invoice Tax Template Feishu Multi-Dimensional Table/Excel Auto-Calc Tutorial Delivery; cover uses dashboard screenshots + formula close-ups; package includes Excel/Feishu Multi-Dimensional Table dual versions + 5-min getting-started video tutorial; auto-delivery set to cloud drive link; after-sales promises free push of version updates.",
+   "effort": "low",
+   "prototype": "multidim-table",
+   "videoFit": "medium",
+   "sourcePlatform": "web",
+   "sourceUrl": "https://gridleaf-studio.itch.io/complete-2027-life-study-money-bundle/devlog/1829081/just-launched-2027-life-study-money-template-suite-2200-excelgoogle-sheets-formulas-notion",
+   "sourceNote": "GridLeaf Studio listed three templates on itch.io on 2026-12-03: Finals Week Command Center $7, 2027 Zero-Based Budget & Salary Planning $9 (includes 1196+ formulas/Notion/PDF), Freelance Client Invoice Tax Income Tracking $11, three-piece bundle $12 (claimed $27 value), ZIP instant download; sales/revenue unverified.",
+   "sourceDate": "2026-12-03"
+  },
+  {
+   "id": 83,
+   "boardId": 83,
+   "issueId": 6,
+   "category": "custom-design",
+   "title": "AI Avatar Self-Service Card Code Shop | Selfie to Animated Movie/3D Blind Box Style",
+   "summary": "Source is the self-service image generation site described in the case (dozens of styles, auto-deliver card codes); generates animated movie/3D blind box/Japanese anime style avatars; buyers only need to upload selfies to self-service switch among dozens of styles and download watermark-free originals, suitable for young users wanting low-cost personalized avatars.",
+   "priceHint": "¥6.9-7.9/piece (peer reference)",
+   "riskLevel": "medium",
+   "riskTip": "Disney and other IP style naming carries infringement risk; user-uploaded selfies involve portrait authorization and original image privacy deletion compliance. Mitigation: Avoid Disney and other trademarks in title/details, use generic descriptions like 3D blind box style/animated movie style; site processes uploads instantly without storing originals; privacy policy clearly informs.",
+   "packagingTip": "Xianyu title formula: AI Avatar Custom/Selfie to Animated Movie 3D Blind Box Anime Style/Auto-Deliver Card Code Self-Service Style Switch; cover shows 3 comparison images of different styles; after payment auto-delivers card code redirecting to self-service site, buyer independently uploads selfie, switches styles, downloads originals; provide '3-Minute Getting Started Tutorial' pinned; after-sales promises unsatisfied can switch style and regenerate.",
+   "effort": "low",
+   "prototype": "single-file-tool",
+   "videoFit": "high",
+   "sourcePlatform": "闲鱼",
+   "sourceUrl": "https://www.earner.work/en/articles/xianyu-ai-avatar-custom-shop/",
+   "sourceNote": "Source claims: Xianyu AI avatar custom shop, selfie produces Disney/3D blind box/Japanese anime style HD avatars in 1 minute, priced ¥6.9-7.9; payment auto-delivers card code redirecting to self-service site, dozens of styles unlimited switching, download watermark-free originals when satisfied, almost no manual retouching; article claims cumulative 10,000+ buyers, nearly ¥100,000 revenue (source claim, unverified), and notes from case description, not replicable for everyone, copyright and platform rules need self-verification. Unverified sales.",
+   "sourceDate": null
+  },
+  {
+   "id": 84,
+   "boardId": 84,
+   "issueId": 6,
+   "category": "content-service",
+   "title": "Year-End Performance Report PPT Structure Ghostwriting Service",
+   "summary": "Source mentions student tier ¥10-30/page, senior tier ¥30-35/page, design studio ¥80-200/page, 20 pages = ¥200-1600. Selling four-part structure judgment: performance review/data presentation/problem reflection/next year plan, not pure layout.",
+   "priceHint": "¥200-1600/piece (peer reference, 20-page basis)",
+   "riskLevel": "medium",
+   "riskTip": "Report season lasts only one month; requires deep communication for business understanding; revisions prone to disputes; high data confidentiality requirements. Mitigation: Preset industry template library; contract fixes revision rounds and delivery standards; data processed locally without retention; pre-warm in advance to accumulate seed orders.",
+   "packagingTip": "High fulfillment cost, not entering production candidates. Xianyu title formula: Year-End Report PPT Ghostwrite + Industry + Page Count; cover shows four-part structure diagram; package includes outline communication + first draft + two revisions + final source files; agree to fix revision rounds, collect 30-50% deposit, client performance data deleted upon completion not used as case; report season lasts only about one month.",
+   "effort": "high",
+   "prototype": "prompt-workflow",
+   "videoFit": "medium",
+   "sourcePlatform": "公众号",
+   "sourceUrl": "https://www.woshipm.com/share/6507557.html",
+   "sourceNote": "Everyone Is a Product Manager 2026-12-09 '4 AI Gigs That Can Make Money Before New Year' report PPT Xianyu student tier ¥10-30/page, 2026 pricing standard senior tier static ¥30/page dynamic ¥35/page, design studio ¥80-200/page; 20 pages = ¥200-1600; template reuse compresses one order from 4 hours to 1 hour per practitioner self-report untested; report season lasts only about one month. Sales/revenue figures are source claims, unverified.",
+   "sourceDate": "2026-12-09"
+  },
+  {
+   "id": 85,
+   "boardId": 85,
+   "issueId": 6,
+   "category": "course-coach",
+   "title": "WorkBuddy+ Quark Netdisk Xianyu Auto-Delivery Tutorial",
+   "summary": "Build an unattended delivery system using a ~¥300 used mini PC + free WorkBuddy CLI and Quark Netdisk Skill; newbies buy the packaged version for the config checklist, spec matching pitfall guide, and complete test flow to avoid sending wrong links and triggering complaints.",
+   "priceHint": "¥49-199 suggested pricing",
+   "riskLevel": "medium",
+   "riskTip": "Virtual materials easily delisted, Quark Skill/Xianyu rules can change anytime, sending wrong link is worse than not sending; mitigate: teach only compliant materials (public domain/self-made/authorized), include pre-delivery verification checklist and wrong-link rollback scripts, do not touch overseas LLM accounts/tokens (12-11 new rule red line).",
+   "packagingTip": "Xianyu title formula: WorkBuddy Auto-Delivery Setup Tutorial + Config Checklist + Spec Matching Table + Test Cases; cover shows 15-track successful run screenshots + Quark share link generation demo; bundle includes WorkBuddy headless mode config file, Quark Skill config instructions, open-source delivery assistant spec matching rule table, end-to-end test checklist; provide 1 remote co-run session to clear first order; auto-delivery uses Quark official Skill + open-source assistant, after-sales only answers config questions, does not operate on behalf.",
+   "effort": "medium",
+   "prototype": "agent-skill",
+   "videoFit": "medium",
+   "sourcePlatform": "GitHub",
+   "sourceUrl": "https://github.com/szwnba/affweb/issues/873",
+   "sourceNote": "Source: GitHub issue 2026-12-12 hands-on record. Author claims ~¥300 used mini PC investment, cleared 15 tracks auto-delivery, fully unattended; content quality is the ceiling, virtual materials have delisting risk, positioned as compliant not selling pirated, sending wrong link worse than not sending; no transaction revenue evidence provided, sales/revenue unverified.",
+   "sourceDate": "2026-12-12"
+  },
+  {
+   "id": 86,
+   "boardId": 86,
+   "issueId": 6,
+   "category": "coupon-rights",
+   "title": "Quark Netdisk SVIP Official Price-Comparison & Direct-Link Info Pack",
+   "summary": "Tmall Quark Official Flagship Store Double 12 promo: SVIP 2-year card ¥208 with 15 extra days (equiv. ¥104/year), annual card ¥115 with 7 extra days, far below official ¥300/year and daily promo ¥158/year. Buyers pay for the comparison pack to avoid researching stacking rules, fear buying wrong, want one-click direct official links.",
+   "priceHint": "Official promo price ¥115-208 (reference); info pack suggested pricing ¥9.9",
+   "riskLevel": "low",
+   "riskTip": "Risk: promo can end anytime (material notes 12-14 deadline), official prices can change anytime, buyers may mistake seller for proxy purchaser when only selling info. Mitigate: doc header in red states only organizes official public promo links and rules, no proxy purchase, no account access, prices subject to official page real-time, and promise one free update before promo ends.",
+   "packagingTip": "Xianyu title formula: [Quark Netdisk SVIP Official Price Comparison] 2-Year Card from ¥104/year | Tmall Flagship Direct Link | Pitfall Guide | Auto-Delivery Doc. Cover: screenshot official promo page price comparison table. Bundle contents: 1) Tmall Quark Official Flagship promo entry instructions (2-year/annual two tiers) 2) Pre-order verification checklist (promo period, gifted days, receiving account) 3) Order step illustrated guide. Auto-delivery: Xianyu auto-delivery hooks Feishu/Tencent Doc link, buyer gets instantly. After-sales: only answers official promo rules, no account login, no refunds.",
+   "effort": "low",
+   "prototype": "multidim-table",
+   "videoFit": "low",
+   "sourcePlatform": "web",
+   "sourceUrl": "https://www.mydrivers.com/1/1171/1171329.htm",
+   "sourceNote": "Source: Kuaikeji 2026-12-12 (marked as ad promo info). Article states: Tmall Quark Official Flagship Double 12, SVIP 2-year card 24 months for ¥208 plus 15 gifted days (equiv. ¥104/year), annual card ¥115 plus 7 gifted days; official pricing ¥300/year, daily promo ¥158/year; promo period Dec 4 - Dec 14 (today 12-14 deadline). Sales/revenue figures: unverified transactions.",
+   "sourceDate": "2026-12-12"
+  },
+  {
+   "id": 87,
+   "boardId": 87,
+   "issueId": 6,
+   "category": "prompt-skill",
+   "title": "Xianyu/Xiaohongshu Digital Product Full-Flow Prompt Pack",
+   "summary": "Free source is X user @socialwithaayan's 18 Grok 4 prompt Thread, covering selection to maintenance full chain; buyers pay to save 10+ hours of localization rewrite, variable filling, and example adaptation.",
+   "priceHint": "¥19.9-49.9 suggested pricing",
+   "riskLevel": "medium",
+   "riskTip": "Direct translation/repost of original thread constitutes infringement risk; mitigate: full Chinese rewrite of scenario-based prompts, self-made variables and examples, prominently note inspiration source @socialwithaayan in copy.",
+   "packagingTip": "Xianyu title formula: Xianyu/Xiaohongshu Digital Product Full-Flow Prompt Pack | 18 Links Fill-in Ready | With Variable Examples; cover shows side-by-side comparison of original prompt vs filled example; bundle 18 Markdown files (each link contains scenario description, fill-in variable table, Chinese example, pitfall tips); netdisk auto-delivery; after-sales promises free push of version updates.",
+   "effort": "low",
+   "prototype": "prompt-workflow",
+   "videoFit": "medium",
+   "sourcePlatform": "X",
+   "sourceUrl": "https://threadreaderapp.com/thread/2019058939984495046.html?utm_campaign=topunroll",
+   "sourceNote": "Source: X user @socialwithaayan's Thread (Thread Reader mirror, page shows no date), 18 Grok 4 prompts covering digital product full flow (selection, pain point research, competitor analysis, product blueprint, template design system, sales page copy, pricing calculation, launch timeline, email sequence, FAQ, review collection, update roadmap, upsell, content marketing, refund prevention, affiliate promotion, bundling strategy, maintenance system); OP claims product pricing $15-$97 impulse buy tier, doable in 10 hours (OP claim, unverified transactions).",
+   "sourceDate": null
+  },
+  {
+   "id": 88,
+   "boardId": 88,
+   "issueId": 6,
+   "category": "course-coach",
+   "title": "Xianyu AI Skill Order-Taking Product Selection & Anti-Dispute SOP Course",
+   "summary": "The material cites Xianyu's official H1 data: 9.816 million AI service orders, 157% YoY growth, nearly 5 million paying users, sellers' average monthly GMV of ¥897 (GMV not net profit), etc., packaging a three-tier product selection table, title formula, revision boundary scripts, and sample production checklist into a course sold to zero-foundation people wanting to take orders, with no income guarantee.",
+   "priceHint": "¥29.9-69 suggested pricing",
+   "riskLevel": "medium",
+   "riskTip": "Material draws clear red lines: ghostwriting academic papers strictly avoided; platform cracks down on income guarantees/false advertising with high risk, copy removes all monetization language throughout and adds no-income-guarantee disclaimer; skill order-taking prone to disputes, mitigated by fixing revision counts + delivery standards checklist.",
+   "packagingTip": "Packaged per material SOP: 1) Selection table (¥10-50 defense PPT/resume/background swap, ¥50-200 pet portraits/couple avatars/cover images, ¥100-500 talking-head videos/AI voiceovers/promo videos); 2) Title formula = specific scenario word + deliverable + price anchor; 3) 3-5 before-and-after comparison samples for cover; 4) Lock in 2 free minor revisions, overage quoted separately boundary script; 5) Sample production checklist (prompts + parameters + post-processing steps) delivered with course; 6) Use auto-delivery tool to send Notion/Lark doc links, after-sales only answers questions no revisions.",
+   "effort": "medium",
+   "prototype": "prompt-workflow",
+   "videoFit": "medium",
+   "sourcePlatform": "X",
+   "sourceUrl": "https://haowenji.com/articles/x-2129575003687727104",
+   "sourceNote": "Material from Haowenji repost of X long-form (original author not shown) 2026-12-06. Cites Xianyu official H1 data: 9.816 million AI service orders, 157% YoY growth, nearly 5 million paying users, sellers' average monthly GMV ¥897 (note: GMV not net profit), skill order-taking accounts for 45.1%; three-tier price bands and SOP details per material original text; above sales/GMV figures are per source claims, unverified transactions.",
+   "sourceDate": "2026-12-06"
   }
  ]
 }

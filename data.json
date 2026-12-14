@@ -5,48 +5,48 @@
   "url": "https://xianyu.itis.chat",
   "lang": "zh"
  },
- "updated": "2026-12-07",
- "totalItems": 76,
+ "updated": "2026-12-14",
+ "totalItems": 88,
  "categories": [
   {
    "key": "ai-account",
    "name": "AI账号与代充",
-   "count": 9
+   "count": 10
   },
   {
    "key": "ai-install",
    "name": "代装与部署",
-   "count": 8
+   "count": 9
   },
   {
    "key": "prompt-skill",
    "name": "提示词/Skill",
-   "count": 15
+   "count": 18
   },
   {
    "key": "template-pack",
    "name": "模板资料包",
-   "count": 7
+   "count": 9
   },
   {
    "key": "custom-design",
    "name": "定制设计",
-   "count": 12
+   "count": 13
   },
   {
    "key": "content-service",
    "name": "内容代做",
-   "count": 10
+   "count": 11
   },
   {
    "key": "course-coach",
    "name": "教程陪跑",
-   "count": 8
+   "count": 10
   },
   {
    "key": "coupon-rights",
    "name": "卡券权益",
-   "count": 7
+   "count": 8
   }
  ],
  "issues": [
@@ -84,6 +84,13 @@
    "date": "2026-12-07",
    "itemCount": 10,
    "summary": "本期 10 条（X来源 2 条），覆盖 7 个分类；Pi 生成 9 条 / 人工兜底 1 条"
+  },
+  {
+   "id": 6,
+   "label": "2026-12-14 周更",
+   "date": "2026-12-14",
+   "itemCount": 12,
+   "summary": "本期 12 条（X来源 2 条），覆盖 8 个分类；Pi 生成 12 条 / 人工兜底 0 条"
   }
  ],
  "items": [
@@ -1530,6 +1537,234 @@
    "sourceUrl": "https://www.ithome.com/1/032/795.htm",
    "sourceNote": "IT之家文章：WPS超级会员3年日常298元，买超会3年送京东PLUS等联合会员1年，叠加京东平台大额补贴后实付约193元，下单前加入店铺会员、付款后可用积分兑换20元京东E卡，折合仅需173元、单会员单年折合43.25元；E卡每天限量200份、每日0点补货，联合会员具体是哪一家限账号随缘弹出；页面未显示发布日期，搜索显示约11天前更新；价格以结算页实付为准，未核实成交。",
    "sourceDate": null
+  },
+  {
+   "id": 77,
+   "boardId": 77,
+   "issueId": 6,
+   "category": "ai-install",
+   "title": "AI Skill/智能体远程安装包跑通服务",
+   "summary": "源头是闲鱼上稀缺的真代装供给（同行标价¥9.99-¥599、真服务仅约8-9条），买家卡在下载、环境、配置任一步就放弃，愿付费买“远程装好、跑通、教会发第一个任务”的一次性服务。",
+   "priceHint": "¥50/单（同行参考，源文建议价）",
+   "riskLevel": "medium",
+   "riskTip": "风险：远程操作涉及买家账号授权，易引发信任危机或纠纷。降低：详情页显著标注“不留存凭据、全程可录屏、仅配置不代操作业务”，采用向日葵/ToDesk临时授权码模式，单单截图留存聊天记录备证。",
+   "packagingTip": "标题公式：AI Skill安装/智能体安装/AI Agent远程部署+包跑通+教第一条任务；封面放远程协助截图+成功日志；打包内容：远程会话装环境+鉴权配置+跑通首任务+简易口述教程；预约用向日葵/ToDesk临时授权码、约定时间段远程；售后承诺不留存账号密码、不代充、不卖成品号，隐私边界写进详情页置顶。",
+   "effort": "medium",
+   "prototype": "agent-skill",
+   "videoFit": "medium",
+   "sourcePlatform": "闲鱼",
+   "sourceUrl": "https://yunzhi.dev/post/p0jjk5vlx52rx",
+   "sourceNote": "云智论坛2026-12-12闲鱼专项实测（只读调研）：去重后在售约8-9条、24小时新发7条、头部仅2人；代表标价Skill远程安装¥9.99、AI Agent远程部署¥15、本地AI搭建¥88、智能体搭建带练¥599、¥2-3.99引流价；建议¥50一口价远程安装并跑通教会首任务。销量/收入数字为来源说法，未核实成交。",
+   "sourceDate": "2026-12-12"
+  },
+  {
+   "id": 78,
+   "boardId": 78,
+   "issueId": 6,
+   "category": "ai-account",
+   "title": "闲鱼AI账号代充/共享号/API中转禁售警示",
+   "summary": "闲鱼官方2026-12-11发布治理公告，明确禁止境外大模型账号买卖/出租/共享、会员代充、API中转及Token额度售卖，违规将删除商品、限制发布、冻结账号。",
+   "priceHint": "无（禁售，不定价）",
+   "riskLevel": "extreme",
+   "riskTip": "自有号代充（自家号帮充）与共享号（多人轮流用）均属禁售；成品号（现成账号）更易被判定贩卖账号。Session Token泄露会导致账号被官方封禁、隐私外泄；黑卡代充面临退款追款、资金冻结；多IP登录触发风控批量封号；平台一键下架冻结店铺，申诉极难通过。",
+   "packagingTip": "自查下架清单：1) 搜索店铺所有含ChatGPT/Claude/Gemini/Sora/代充/共享号/API/Token/额度/中转/镜像/聚合/越狱/去水印/论文代写关键词的链接；2) 全部手动下架并删除；3) 检查谐音暗语变体（如GPT→G、Claude→克劳德）；4) 清理评论区引流私域的违规话术；5) 如已成交订单未发货，主动退款并解释平台新规。",
+   "effort": "low",
+   "prototype": "prompt-workflow",
+   "videoFit": "low",
+   "sourcePlatform": "web",
+   "sourceUrl": "https://www.ithome.com/1/040/761.htm",
+   "sourceNote": "来源：IT之家2026-12-11《闲鱼发布AI相关商品治理公告》；公告列举禁止类目含境外大模型账号买卖出租共享、会员代购代充值、代注册代下载代部署代问答代生成、API密钥及中转/代理/镜像/聚合调用、Token/额度/积分/兑换码售卖、越狱破解/去除AI标识/深度伪造/论文代写；谐音暗语同治；处罚为删除商品、限制发布、冻结账号。销量/收入数字：未核实成交。",
+   "sourceDate": "2026-12-11"
+  },
+  {
+   "id": 79,
+   "boardId": 79,
+   "issueId": 6,
+   "category": "prompt-skill",
+   "title": "中文公文写作Skill新手安装包+场景示例库",
+   "summary": "源头是GitHub开源仓库chinese-official-writing-skill（MIT协议、免费版够日常），覆盖请示报告通知函纪要方案总结讲话新闻等公文类型及GB/T 9704国标排版。买家为不想折腾配置、需现成示例库和排版教程的公务员/事业单位/国企职员买单。",
+   "priceHint": "¥9.9-29.9建议定价",
+   "riskLevel": "low",
+   "riskTip": "风险：开源免费资源被质疑卖开源。降低：商品详情页首行加粗注明源码免费开源，本商品售卖的是整理打包、示例库编写、教程制作的人工服务费，并附上GitHub原仓库链接；严格遵守MIT保留版权声明。",
+   "packagingTip": "闲鱼标题公式：中文公文写作AI技能包+国标排版教程+示例库 全自动发货；封面用Word公文排版对比图（去AI黑话前后）；打包内容：1)整理好的Skill安装包（含离线脚本）2)请示/报告/通知等场景示例库 3)GB/T 9704排版图文教程 4)避坑指南；自动发货设置网盘链接+提取码；售后承诺版本更新免费同步，保留MIT署名并在说明页注明源头免费获取地址。",
+   "effort": "low",
+   "prototype": "agent-skill",
+   "videoFit": "medium",
+   "sourcePlatform": "GitHub",
+   "sourceUrl": "https://github.com/gongyu0918-debug/chinese-official-writing-skill",
+   "sourceNote": "素材实测：GitHub仓库gongyu0918-debug/chinese-official-writing-skill，107 stars、9 forks、MIT许可、版本2.3.6；README徽章显示SkillHub downloads 571,047、WorkBuddy installs 8.45w（徽章数字，未独立核实）；免费版够日常，作者专业版WorkBuddy推广期6元买断。未核实成交。",
+   "sourceDate": null
+  },
+  {
+   "id": 80,
+   "boardId": 80,
+   "issueId": 6,
+   "category": "prompt-skill",
+   "title": "去AI味写作Skill新手包",
+   "summary": "基于GitHub 1045星项目OUBIGFA/De-AI-Prompt-Enhancer-Writer-Booster-SKILL，提供good-writing与de-AI-writing双模式、24项AI痕迹检测、7大铁律及审计脚本；自媒体、文案、学生写作者买包装版是为省配置时间、拿现成前后对照示例与文风定制说明直接上手。",
+   "priceHint": "¥9.9-29.9建议定价",
+   "riskLevel": "medium",
+   "riskTip": "许可证未显示，上游op7418/Humanizer-zh授权链路不明，直接打包分发存在侵权风险；降低方式：联系原作者获书面授权、或仅售安装教程+配置模板引导买家自行fork原仓库、并在描述明确声明非原创代码。",
+   "packagingTip": "闲鱼标题公式：去AI味写作提示词Skill包｜Claude Code/Cursor/Windsurf通用｜安装教程+对照例+文风定制；封面用改写前后对比截图；打包含安装说明、审计脚本使用说明、改写前后对照示例、自有文风提取模板；发货设自动发货附网盘链接；售后承诺版本更新免费同步。",
+   "effort": "low",
+   "prototype": "agent-skill",
+   "videoFit": "high",
+   "sourcePlatform": "GitHub",
+   "sourceUrl": "https://github.com/OUBIGFA/De-AI-Prompt-Enhancer-Writer-Booster-SKILL",
+   "sourceNote": "素材实测GitHub页面显示1045 stars、100 forks，未显示许可证；功能含双模式、24项检测、7大铁律、审计脚本、上游Humanizer-zh均为页面声称；无成交证据，收入数字为建议定价非实测。未核实成交。",
+   "sourceDate": null
+  },
+  {
+   "id": 81,
+   "boardId": 81,
+   "issueId": 6,
+   "category": "template-pack",
+   "title": "2027元旦主题班会PPT包（课件+教案+逐字稿）",
+   "summary": "小红书虚拟课件赛道已有同行跑通12.9-29.9元客单价，小学班主任为省备课时间愿付费买完整可编辑包（课件+教案+逐字稿）。",
+   "priceHint": "¥12.9-29.9（同行参考）",
+   "riskLevel": "medium",
+   "riskTip": "风险：政治性选题违规、字体版权、同质化竞争、GMV未核实。降低：避选政治敏感节点、全套用思源黑体、自制差异化内容（如加入班级互动环节设计）、小批量测款后再扩量。",
+   "packagingTip": "闲鱼标题用2027元旦主题班会PPT可编辑+教案+逐字稿+情景视频；封面放课件首页+教案目录截图；打包含PPT源文件/Word教案/逐字稿TXT/导入视频MP4；用思源黑体规避字体侵权；发布勾选AI标识；自动发货设百度网盘链接；售后承诺版本更新免费补发。若需逐套定制视频则履约成本高，不进生产候选",
+   "effort": "low",
+   "prototype": "xiaohongshu-tool",
+   "videoFit": "high",
+   "sourcePlatform": "小红书",
+   "sourceUrl": "https://www.lipsw.com/wcxmdq/28484.html",
+   "sourceNote": "网创项目网2026-12-08转述小红书虚拟课件实战：主题班会PPT客单价12.9-29.9元，22.9档带情景导入视频；分享者自称小红书虚拟项目GMV 90多万、7人团队（分享者说法，未核实）；12月选题冬季元旦/交通安全/圣诞，1月元旦新年/期末复习/寒假注意事项；完整交付=可编辑课件+教案+逐字稿，加视频为高客单；字体须免费商用（思源黑体最稳），发布须勾选AI内容标识；政治性选题新手别碰。产品想法：自制2027元旦主题班会PPT包卖给小学班主任。价格口径为同行参考，未核实成交。",
+   "sourceDate": "2026-12-08"
+  },
+  {
+   "id": 82,
+   "boardId": 82,
+   "issueId": 6,
+   "category": "template-pack",
+   "title": "2027零基预算+自由职业收入追踪多维表格系统",
+   "summary": "itch.io有$12三件套模板（零基预算/发票税务/指挥中心），自由职业者买中文版多维表格系统是为省配置时间、即拿即用。",
+   "priceHint": "¥29.9-69建议定价（系统感产品）",
+   "riskLevel": "low",
+   "riskTip": "风险：GridLeaf原版有版权，直接转售侵权。降低：全自制公式逻辑与版式，仅借鉴品类结构；标注非官方中文化自制版规避混淆。",
+   "packagingTip": "闲鱼标题公式：2027零基预算表+自由职业收入追踪+发票税务模板 飞书多维表格/Excel自动计算 教程发货；封面用仪表盘截图+公式特写；打包含Excel/飞书多维表格双版本+5分钟上手视频教程；自动发货设置网盘链接；售后承诺版本更新免费推送。",
+   "effort": "low",
+   "prototype": "multidim-table",
+   "videoFit": "medium",
+   "sourcePlatform": "web",
+   "sourceUrl": "https://gridleaf-studio.itch.io/complete-2027-life-study-money-bundle/devlog/1829081/just-launched-2027-life-study-money-template-suite-2200-excelgoogle-sheets-formulas-notion",
+   "sourceNote": "GridLeaf Studio 2026-12-03在itch.io上架三款模板：期末周指挥中心$7、2027零基预算与工资规划$9（含1196+公式/Notion/PDF）、自由职业客户发票税务收入追踪$11，三件套$12（标称$27价值），ZIP即时下载；销量/收入未核实成交。",
+   "sourceDate": "2026-12-03"
+  },
+  {
+   "id": 83,
+   "boardId": 83,
+   "issueId": 6,
+   "category": "custom-design",
+   "title": "AI头像自助卡密店｜自拍转动画电影/3D盲盒风",
+   "summary": "源头是案例文所述的自助生图网站（几十种画风、自动发卡密），生成动画电影/3D盲盒/日系动漫风头像，买家只需上传自拍即可自助切换几十种画风下载无水印原图，适合想要低成本个性化头像的年轻用户。",
+   "priceHint": "¥6.9-7.9/单（同行参考）",
+   "riskLevel": "medium",
+   "riskTip": "迪士尼等IP画风命名存在侵权风险、用户上传自拍涉及肖像授权与原图隐私删除合规；降低：标题/详情避用迪士尼等商标改用3D盲盒风/动画电影风等通用描述，网站上传即时处理不存原图、隐私政策明确告知。",
+   "packagingTip": "闲鱼标题公式：AI头像定制/自拍转动画电影3D盲盒动漫风/自动发卡密自助换风格；封面放3张不同风格对比图；付款后自动发卡密跳转自助网站，买家自主上传自拍、切换画风、下载原图；提供《3分钟上手教程》置顶；售后承诺不满意可换风格重出。",
+   "effort": "low",
+   "prototype": "single-file-tool",
+   "videoFit": "high",
+   "sourcePlatform": "闲鱼",
+   "sourceUrl": "https://www.earner.work/en/articles/xianyu-ai-avatar-custom-shop/",
+   "sourceNote": "素材称：闲鱼AI头像定制店，自拍1分钟出迪士尼/3D盲盒/日系动漫风高清头像，定价6.9-7.9元；付款自动发卡密跳转自助网站，几十种画风无限切换、满意后下载无水印原图，几乎不用人工修图；文中称累计1万+买家、接近10万元收入（来源说法、未核实），并注明来自案例描述、不代表人人可复制、版权与平台规则需自核。未核实成交。",
+   "sourceDate": null
+  },
+  {
+   "id": 84,
+   "boardId": 84,
+   "issueId": 6,
+   "category": "content-service",
+   "title": "年终述职PPT结构代做服务",
+   "summary": "素材提到学生档10-30元/页、资深档30-35元/页、设计工作室80-200元/页，20页即200-1600元。卖的是四段式业绩复盘/数据呈现/问题反思/来年计划的结构判断，非单纯排版。",
+   "priceHint": "¥200-1600/份（同行参考，20页口径）",
+   "riskLevel": "medium",
+   "riskTip": "述职季仅一个月、需深度沟通业务理解、改稿易扯皮、数据保密要求高。降低：预设行业模板库、合同写死改稿轮次与交付标准、数据本地处理不留存、提前预热积累种子单。",
+   "packagingTip": "履约成本高，不进生产候选。闲鱼标题公式：年终述职PPT代做+行业+页数；封面晒四段式结构图；打包含大纲沟通+初稿+两次改稿+终稿源文件；约定写死改稿次数、收3-5成定金、客户业绩数据做完即删不作案例；述职季仅约一个月。",
+   "effort": "high",
+   "prototype": "prompt-workflow",
+   "videoFit": "medium",
+   "sourcePlatform": "公众号",
+   "sourceUrl": "https://www.woshipm.com/share/6507557.html",
+   "sourceNote": "人人都是产品经理2026-12-09《年前能挣钱的4种AI活》述职PPT闲鱼学生档10-30元/页，2026报价标准资深档静态30元/页动态35元/页，设计工作室80-200元/页；20页即200-1600元；模板复用一单4小时压到1小时为从业者自述未实测；述职季仅约一个月。销量/收入数字为来源说法，未核实成交。",
+   "sourceDate": "2026-12-09"
+  },
+  {
+   "id": 85,
+   "boardId": 85,
+   "issueId": 6,
+   "category": "course-coach",
+   "title": "WorkBuddy+夸克网盘闲鱼自动发货教程",
+   "summary": "利用约300元二手迷你主机+免费WorkBuddy CLI与夸克网盘Skill搭建无人值守发货体系；新手买包装版是为了拿配置清单、规格匹配避坑指南与完整测试流程，避免发错链接导致投诉。",
+   "priceHint": "¥49-199建议定价",
+   "riskLevel": "medium",
+   "riskTip": "虚拟资料易被下架、夸克Skill/闲鱼规则随时变更、发错链接比不发更糟；降低：仅教合规资料（公域/自制/授权），配套发货前核对清单与误发回撤话术，不碰境外大模型账号/Token（12-11新规红线）。",
+   "packagingTip": "闲鱼标题公式：WorkBuddy自动发货搭建教程+配置清单+规格匹配表+测试用例；封面放15赛道跑通截图+夸克分享链接生成演示；打包含WorkBuddy无头模式配置文件、夸克Skill配置说明、开源发货助手规格匹配规则表、端到端测试清单；提供1次远程陪跑调通首单；自动发货用夸克官方Skill+开源助手，售后仅答疑配置不代运营。",
+   "effort": "medium",
+   "prototype": "agent-skill",
+   "videoFit": "medium",
+   "sourcePlatform": "GitHub",
+   "sourceUrl": "https://github.com/szwnba/affweb/issues/873",
+   "sourceNote": "来源：GitHub issue 2026-12-12实操记录。作者称投入约300元二手迷你主机，跑通15个赛道自动发货，全程无人值守；内容质量是上限、虚拟资料有下架风险、定位合规不卖盗版、发错链接比不发更糟；未提供成交收入证据，销量/收入未核实。",
+   "sourceDate": "2026-12-12"
+  },
+  {
+   "id": 86,
+   "boardId": 86,
+   "issueId": 6,
+   "category": "coupon-rights",
+   "title": "夸克网盘SVIP官方比价代下信息包",
+   "summary": "天猫夸克官方旗舰店双12活动：SVIP双年卡208元送15天（折合104元/年）、年卡115元送7天，远低于官方定价300元/年及日常大促158元/年。买家因不想研究叠加规则、怕买错、想要一键直达官方链接而付费购买比价整理包。",
+   "priceHint": "官方活动价¥115-208（参考）；信息包建议定价¥9.9",
+   "riskLevel": "low",
+   "riskTip": "风险：活动随时截止（素材注明12-14截止）、官方价格随时变动、买家误以为卖家代下单实则只卖信息。降低：文档首行加红仅整理官方公开活动链接与规则，不代下单、不碰账号、价格以官方页面实时为准，并承诺活动结束前免费更新一次。",
+   "packagingTip": "闲鱼标题公式：【夸克网盘SVIP官方比价】双年卡104元/年起｜天猫旗舰店直达链接｜避坑指南｜自动发货文档。封面：截图官方活动页价格对比表。打包内容：1)天猫夸克官方旗舰店活动入口说明（双年卡/年卡两档）2)下单前核对清单（活动期限、赠送天数、到账账号）3)下单步骤图文。自动发货：闲鱼自动发货挂飞书/腾讯文档链接，买家拍下秒得。售后：仅答疑官方活动规则，不涉及账号登录、不退费。",
+   "effort": "low",
+   "prototype": "multidim-table",
+   "videoFit": "low",
+   "sourcePlatform": "web",
+   "sourceUrl": "https://www.mydrivers.com/1/1171/1171329.htm",
+   "sourceNote": "来源：快科技2026-12-12（标注广告促销信息）。文中称：天猫夸克官方旗舰店双12，SVIP双年卡24个月到手208元加赠15天（折合104元/年）、年卡115元加赠7天；官方定价300元/年、日常大促158元/年；活动时间12月4日-12月14日（今日12-14截止）。销量/收入数字：未核实成交。",
+   "sourceDate": "2026-12-12"
+  },
+  {
+   "id": 87,
+   "boardId": 87,
+   "issueId": 6,
+   "category": "prompt-skill",
+   "title": "闲鱼/小红书数字产品全流程提示词包",
+   "summary": "免费源头是X用户@socialwithaayan的18条Grok 4提示词Thread，覆盖选品到维护全链路；买家付费图省去10小时以上本地化改写、填空变量与示例的适配时间。",
+   "priceHint": "¥19.9-49.9建议定价",
+   "riskLevel": "medium",
+   "riskTip": "直接翻译搬运原帖构成侵权风险；降低：全中文重写场景化提示词、自造变量与示例、文案显著处注明灵感来源@socialwithaayan。",
+   "packagingTip": "闲鱼标题公式：闲鱼/小红书数字产品全流程提示词包|18环节填空即用|含变量示例；封面做原始prompt与填空后示例的左右对比图；打包18个Markdown文件（每环节含场景说明、填空变量表、中文示例、避坑提示）；网盘自动发货；售后承诺版本更新免费推送。",
+   "effort": "low",
+   "prototype": "prompt-workflow",
+   "videoFit": "medium",
+   "sourcePlatform": "X",
+   "sourceUrl": "https://threadreaderapp.com/thread/2019058939984495046.html?utm_campaign=topunroll",
+   "sourceNote": "来源：X用户@socialwithaayan的Thread（Thread Reader镜像，页面未显示日期），18条Grok 4提示词覆盖数字产品全流程（选品、痛点调研、竞品分析、产品蓝图、模板设计系统、销售页文案、定价计算、上线时间线、邮件序列、FAQ、评价征集、更新路线、加购、内容营销、退款预防、联盟推广、打包策略、维护系统）；帖主称产品定价$15-$97冲动消费带、10小时内可做（帖主说法，未核实成交）。",
+   "sourceDate": null
+  },
+  {
+   "id": 88,
+   "boardId": 88,
+   "issueId": 6,
+   "category": "course-coach",
+   "title": "闲鱼AI技能接单选品与防扯皮SOP课",
+   "summary": "素材引用闲鱼官方上半年AI服务981.6万单、同比增长157%、近500万人付费、卖家月均成交额897元（成交额非净利润）等数据，将三档选品表、标题公式、改稿边界话术、样品制作清单打包成课，卖给零基础想接单的人，不承诺收入。",
+   "priceHint": "¥29.9-69建议定价",
+   "riskLevel": "medium",
+   "riskTip": "素材明确红线：论文代写严守不碰；平台打击承诺收入/虚假宣传风险高，文案全程去收益化表述、加不承诺收入免责；技能接单易扯皮，靠写死改稿次数+交付标准清单降低纠纷。",
+   "packagingTip": "按素材SOP打包：1) 选档表（10-50元答辩PPT/简历/换背景，50-200元宠物写真/情侣头像/封面图，100-500元口播视频/AI配音/宣传片）；2) 标题公式=具体场景词+交付物+价格锚；3) 3-5份前后对比样品做封面；4) 写死2次免费微调、超出另行报价边界话术；5) 样品制作清单（提示词+参数+后处理步骤）随课交付；6) 用自动发货工具发Notion/飞书文档链接，售后只答疑不改稿。",
+   "effort": "medium",
+   "prototype": "prompt-workflow",
+   "videoFit": "medium",
+   "sourcePlatform": "X",
+   "sourceUrl": "https://haowenji.com/articles/x-2129575003687727104",
+   "sourceNote": "素材来自好文集转载X长文（原作者未显示）2026-12-06。引用闲鱼官方上半年数据：AI服务981.6万单、同比增长157%、近500万人付费、卖家月均成交额897元（注：成交额非净利润）、技能接单占45.1%；三档价格带与SOP细节均为素材原文；上述销量/成交额数字为来源说法，未核实成交。",
+   "sourceDate": "2026-12-06"
   }
  ]
 }
