@@ -39,6 +39,43 @@ function friendLinks(lang){
   const mk = arr => arr.map(([u, z, e]) => `<a href="${u}" target="_blank" rel="noopener">${isEn ? e : z}</a>`).join(' · ');
   return `<div class="footer-links">${isEn ? 'Friendly Links:' : '友情链接：'}${mk(FRIENDS.slice(0, 8))}</div>\n  <div class="footer-links">${mk(FRIENDS.slice(8))}</div>`;
 }
+// Adsterra 广告（狗爸爸 2026-12-18 批准，与 muse/hao/grokbot/搞钱四站同一打法）：
+// 只用 Native Banner（首页）+ 728x90/320x50 响应式横幅槽（首页）+ 300x250（详情页）；
+// Popunder / Social Bar / Smartlink / 468x60 / 160x600 / 160x300 一律不用。key 原文照用，
+// 改广告只改这里，首页经 <!--AD_HOME--> marker 幂等注入、详情页在模板里，同步自动保留不叠加。
+function adLabel(lang){ return lang === 'en' ? 'Sponsored' : '广告'; }
+function adHome(lang){
+  const label = adLabel(lang);
+  return `<div class="ad-slot ad-native">
+    <div class="ad-label">${label}</div>
+    <script async fetchpriority="high" data-cfasync="false" src="https://bauval.org/21/26d2d31daea2c6a673c990617171d2e6"></script>
+    <div id="container-26d2d31daea2c6a673c990617171d2e6"></div>
+  </div>
+  <div class="ad-slot ad-banner">
+    <div class="ad-label">${label}</div>
+    <script>
+      atOptions = window.innerWidth >= 768
+        ? {'key' : '8d6248d4c1c314e70c002079e41a4807', 'format' : 'iframe', 'height' : 90, 'width' : 728, 'params' : {}}
+        : {'key' : 'e4bd6a63a0d0a78dffd2f22a317900b5', 'format' : 'iframe', 'height' : 50, 'width' : 320, 'params' : {}};
+      document.write('<script data-cfasync="false" src="https://bauval.org/22/' + atOptions.key + '"><\\/script>');
+    </script>
+  </div>`;
+}
+function adDetail(lang){
+  return `<div class="ad-slot ad-rect">
+  <div class="ad-label">${adLabel(lang)}</div>
+  <script>
+    atOptions = {
+      'key' : '03fa529423d52b14734b877cd54dbc54',
+      'format' : 'iframe',
+      'height' : 250,
+      'width' : 300,
+      'params' : {}
+    };
+  </script>
+  <script data-cfasync="false" src="https://bauval.org/22/03fa529423d52b14734b877cd54dbc54"></script>
+</div>`;
+}
 const RISKS = ['low','medium','high','extreme'];
 const RISK_ZH = {low:'低风险',medium:'中风险',high:'高风险',extreme:'极高风险'};
 const RISK_EN = {low:'Low risk',medium:'Medium risk',high:'High risk',extreme:'Extreme risk'};
@@ -142,6 +179,7 @@ ${GTM}
   <section><h2>${L.riskTip}</h2><p>${esc(it.riskTip)}</p></section>
   <section><h2>${L.source}</h2><p>${L.srcNote}：${esc(it.sourceNote || '-')}</p><p>${L.date}：${esc(it.sourceDate || '-')} · ${esc(it.sourcePlatform)} · <a href="${esc(it.sourceUrl)}" target="_blank" rel="noopener noreferrer">${L.visit}</a></p></section>
 </main>
+${adDetail(lang)}
 <footer><div class="footer-in">
   ${friendLinks(lang)}
 </div></footer>
@@ -162,12 +200,14 @@ for (const it of en.items) {
 for (const it of zh.items) {
   const h = fs.readFileSync(path.join(ROOT,'item',String(it.id),'index.html'),'utf8');
   if ((h.match(/GTM-MTSFR94G/g) || []).length !== 1) fail(`zh detail ${it.id} GTM count != 1`);
+  if ((h.match(/03fa529423d52b14734b877cd54dbc54/g) || []).length !== 2) fail(`zh detail ${it.id} ad 300x250 count != 1 slot`);
 }
 for (const it of en.items) {
   const h = fs.readFileSync(path.join(ROOT,'en','item',String(it.id),'index.html'),'utf8');
   if ((h.match(/GTM-MTSFR94G/g) || []).length !== 1) fail(`en detail ${it.id} GTM count != 1`);
+  if ((h.match(/03fa529423d52b14734b877cd54dbc54/g) || []).length !== 2) fail(`en detail ${it.id} ad 300x250 count != 1 slot`);
 }
-console.log('detail pages ok (GTM x1 each)');
+console.log('detail pages ok (GTM x1, ad 300x250 x1 each)');
 
 // ---------- friend-links gate (footer drift guard) ----------
 function checkFriends(html, where){
@@ -207,6 +247,10 @@ function injectHome(file, data, lang){
   if ((html.match(/GTM-MTSFR94G/g) || []).length !== 1) fail(`${file} GTM count != 1`);
   html = html.replace(/<!--JSONLD_START-->[\s\S]*?<!--JSONLD_END-->/, `<!--JSONLD_START-->${ldHtml}<!--JSONLD_END-->`);
   html = html.replace(/<!--PRERENDER_START-->[\s\S]*?<!--PRERENDER_END-->/, `<!--PRERENDER_START-->${pre}<!--PRERENDER_END-->`);
+  if (!html.includes('<!--AD_HOME_START-->')) fail(`${file} AD_HOME marker missing`);
+  html = html.replace(/<!--AD_HOME_START-->[\s\S]*?<!--AD_HOME_END-->/, `<!--AD_HOME_START-->\n  ${adHome(lang)}\n  <!--AD_HOME_END-->`);
+  for (const k of ['26d2d31daea2c6a673c990617171d2e6','8d6248d4c1c314e70c002079e41a4807','e4bd6a63a0d0a78dffd2f22a317900b5'])
+    if ((html.match(new RegExp(k, 'g')) || []).length !== (k.startsWith('26d2') ? 2 : 1)) fail(`${file} home ad key count wrong: ${k}`);
   fs.writeFileSync(file, html);
   const m = html.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/);
   if (!m) fail(`${file} JSON-LD missing`);

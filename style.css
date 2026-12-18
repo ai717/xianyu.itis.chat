@@ -85,3 +85,10 @@ img{max-width:100%}
   .detail h1{font-size:20px}
   .footer-in{padding:16px 12px}
 }
+.ad-slot{margin:28px auto 0;text-align:center;max-width:100%}
+.ad-slot .ad-label{font-size:11px;color:var(--muted);letter-spacing:2px;margin-bottom:6px}
+.ad-native{min-height:200px}
+.ad-banner{min-height:68px}
+.ad-rect{min-height:268px}
+.ad-slot iframe{max-width:100%}
+@media(min-width:768px){.ad-banner{min-height:108px}}
